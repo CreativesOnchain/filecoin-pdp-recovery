@@ -1,0 +1,8 @@
+{
+  "name": "pdp-recovery-operator",
+  "private": true,
+  "dependencies": {
+    "@filoz/synapse-core": "0.13.1",
+    "viem": "2.58.13"
+  }
+}

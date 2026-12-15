@@ -1,0 +1,48 @@
+Creatives Onchain  /  Filecoin PDP recovery
+Repair the public repository before sharing the grant application.
+
+These instructions are for the owner of CreativesOnchain/filecoin-pdp-recovery.
+Use Windows PowerShell with Git and Python 3.11 or later. Sign in to Git with
+an account that can push to the repository when prompted in step 2.
+
+1. Extract this ZIP to a short local path. Open the folder containing prepare.py
+   in File Explorer, click the address bar, type powershell and press Enter.
+   Run this command.
+
+   py -3 prepare.py
+
+   The script downloads main to a NEW folder called pdp-ready. It checks the
+   Git tree, stages 188 renames plus .gitattributes and .gitignore, verifies
+   the corrected tree and runs all 131 tests. It leaves existing folders alone.
+   It does not commit or push. If an error appears, stop. If the script says
+   "Public main verified", the repository is already fixed. Skip step 2.
+
+2. Only after "Repair staged" appears, review the changes and publish with an
+   account that has write access. The command below uses the GitHub noreply
+   author address for CreativesOnchain. Run each line separately in the same
+   PowerShell window and stop on any error.
+
+   git -C pdp-ready diff --cached --shortstat
+   git -C pdp-ready -c user.name="CreativesOnchain" -c user.email="242062450+CreativesOnchain@users.noreply.github.com" commit -m "Restore evidence paths and preserve capture bytes"
+   git -C pdp-ready push origin main
+
+   Expected first line of output from the diff command
+   190 files changed, 50 insertions(+)
+
+   If main is protected, push the commit to a review branch instead, then
+   open and merge a pull request on GitHub. Never force push.
+
+   git -C pdp-ready push origin HEAD:restore-evidence-layout
+
+3. Check the public copy from the same PowerShell window.
+
+   py -3 prepare.py --verify
+
+   This downloads a fresh copy to a temporary folder, verifies the expected
+   307 files using the Git tree ID and repeats the offline replay. Look for
+   "Public main verified". If the tree has changed again, the script stops.
+   Review the changes before relying on the replay.
+
+Only commit the staged changes in pdp-ready. Keep this repair kit and the
+application outside the repository. The upload at d49dcb7 is the baseline.
+The corrected Git tree is d345c677ade100f969ae8c6380c44ee62e7033e2.

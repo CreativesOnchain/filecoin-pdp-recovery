@@ -1,0 +1,814 @@
+diff --git a/.gitattributes b/.gitattributes
+new file mode 100644
+index 0000000..f1fe6a7
+--- /dev/null
++++ b/.gitattributes
+@@ -0,0 +1,5 @@
++* text=auto eol=lf
++evidence/** -text
++results/** -text
++comparison/observations.json -text
++*.sha256 -text
+diff --git a/.gitignore b/.gitignore
+new file mode 100644
+index 0000000..d436ffe
+--- /dev/null
++++ b/.gitignore
+@@ -0,0 +1,45 @@
++__pycache__/
++*.py[cod]
++*.partial
++.venv/
++.ruff_cache/
++node_modules/
++.env
++.env.*
++*.pem
++*.key
++run.json
++fixed.json
++journal.jsonl
++*.started.json
++*.submitted.json
++target.json
++control.json
++funding*.json
++before.json
++during.json
++after.json
++probe-*.json
++alert.json
++*.dpapi
++*.registration.json
++*.register-tx.json
++*.termination.json
++*.part
++*local-plan*.json
++.DS_Store
++Thumbs.db
++.idea/
++.vscode/
++*.log
++*.zip
++.venv*/
++*.p12
++*.pfx
++*.credentials.json
++.local/
++fresh-results/
++independent-review/
++!evidence/owned/run.json
++!evidence/owned/**/journal.jsonl
++!evidence/owned/**/probe-*.json
+diff --git a/baseline.sha256 b/evidence/baseline.sha256
+similarity index 100%
+rename from baseline.sha256
+rename to evidence/baseline.sha256
+diff --git a/baseline/README.md b/evidence/baseline/README.md
+similarity index 100%
+rename from baseline/README.md
+rename to evidence/baseline/README.md
+diff --git a/baseline/SHA256SUMS b/evidence/baseline/SHA256SUMS
+similarity index 100%
+rename from baseline/SHA256SUMS
+rename to evidence/baseline/SHA256SUMS
+diff --git a/baseline/evidence/6594000.json b/evidence/baseline/evidence/6594000.json
+similarity index 100%
+rename from baseline/evidence/6594000.json
+rename to evidence/baseline/evidence/6594000.json
+diff --git a/baseline/evidence/6597632-discovery.json b/evidence/baseline/evidence/6597632-discovery.json
+similarity index 100%
+rename from baseline/evidence/6597632-discovery.json
+rename to evidence/baseline/evidence/6597632-discovery.json
+diff --git a/baseline/evidence/6597632.json b/evidence/baseline/evidence/6597632.json
+similarity index 100%
+rename from baseline/evidence/6597632.json
+rename to evidence/baseline/evidence/6597632.json
+diff --git a/baseline/evidence/6602725.json b/evidence/baseline/evidence/6602725.json
+similarity index 100%
+rename from baseline/evidence/6602725.json
+rename to evidence/baseline/evidence/6602725.json
+diff --git a/baseline/evidence/6602726.json b/evidence/baseline/evidence/6602726.json
+similarity index 100%
+rename from baseline/evidence/6602726.json
+rename to evidence/baseline/evidence/6602726.json
+diff --git a/baseline/evidence/6611647.json b/evidence/baseline/evidence/6611647.json
+similarity index 100%
+rename from baseline/evidence/6611647.json
+rename to evidence/baseline/evidence/6611647.json
+diff --git a/baseline/evidence/6628000.json b/evidence/baseline/evidence/6628000.json
+similarity index 100%
+rename from baseline/evidence/6628000.json
+rename to evidence/baseline/evidence/6628000.json
+diff --git a/baseline/index.html b/evidence/baseline/index.html
+similarity index 100%
+rename from baseline/index.html
+rename to evidence/baseline/index.html
+diff --git a/baseline/pilot.csv b/evidence/baseline/pilot.csv
+similarity index 100%
+rename from baseline/pilot.csv
+rename to evidence/baseline/pilot.csv
+diff --git a/baseline/pilot.json b/evidence/baseline/pilot.json
+similarity index 100%
+rename from baseline/pilot.json
+rename to evidence/baseline/pilot.json
+diff --git a/baseline/proof851/README.md b/evidence/baseline/proof851/README.md
+similarity index 100%
+rename from baseline/proof851/README.md
+rename to evidence/baseline/proof851/README.md
+diff --git a/baseline/proof851/blockscout.json b/evidence/baseline/proof851/blockscout.json
+similarity index 100%
+rename from baseline/proof851/blockscout.json
+rename to evidence/baseline/proof851/blockscout.json
+diff --git a/baseline/proof851/verify.py b/evidence/baseline/proof851/verify.py
+similarity index 100%
+rename from baseline/proof851/verify.py
+rename to evidence/baseline/proof851/verify.py
+diff --git a/baseline/publish.py b/evidence/baseline/publish.py
+similarity index 100%
+rename from baseline/publish.py
+rename to evidence/baseline/publish.py
+diff --git a/baseline/recovery.py b/evidence/baseline/recovery.py
+similarity index 100%
+rename from baseline/recovery.py
+rename to evidence/baseline/recovery.py
+diff --git a/baseline/test_recovery.py b/evidence/baseline/test_recovery.py
+similarity index 100%
+rename from baseline/test_recovery.py
+rename to evidence/baseline/test_recovery.py
+diff --git a/captures.sha256 b/evidence/captures.sha256
+similarity index 100%
+rename from captures.sha256
+rename to evidence/captures.sha256
+diff --git a/captures/calibration.json b/evidence/captures/calibration.json
+similarity index 100%
+rename from captures/calibration.json
+rename to evidence/captures/calibration.json
+diff --git a/captures/case851.json b/evidence/captures/case851.json
+similarity index 100%
+rename from captures/case851.json
+rename to evidence/captures/case851.json
+diff --git a/captures/direct.json b/evidence/captures/direct.json
+similarity index 100%
+rename from captures/direct.json
+rename to evidence/captures/direct.json
+diff --git a/captures/first_window.json b/evidence/captures/first_window.json
+similarity index 100%
+rename from captures/first_window.json
+rename to evidence/captures/first_window.json
+diff --git a/captures/mainnet.json b/evidence/captures/mainnet.json
+similarity index 100%
+rename from captures/mainnet.json
+rename to evidence/captures/mainnet.json
+diff --git a/captures/vectors.json b/evidence/captures/vectors.json
+similarity index 100%
+rename from captures/vectors.json
+rename to evidence/captures/vectors.json
+diff --git a/deposits.sha256 b/evidence/deposits.sha256
+similarity index 100%
+rename from deposits.sha256
+rename to evidence/deposits.sha256
+diff --git a/token-final-1-chainlove.json b/evidence/deposits/token-final-1-chainlove.json
+similarity index 100%
+rename from token-final-1-chainlove.json
+rename to evidence/deposits/token-final-1-chainlove.json
+diff --git a/token-final-1-glif.json b/evidence/deposits/token-final-1-glif.json
+similarity index 100%
+rename from token-final-1-glif.json
+rename to evidence/deposits/token-final-1-glif.json
+diff --git a/token-pending-1-chainlove.json b/evidence/deposits/token-pending-1-chainlove.json
+similarity index 100%
+rename from token-pending-1-chainlove.json
+rename to evidence/deposits/token-pending-1-chainlove.json
+diff --git a/token-pending-1-glif.json b/evidence/deposits/token-pending-1-glif.json
+similarity index 100%
+rename from token-pending-1-glif.json
+rename to evidence/deposits/token-pending-1-glif.json
+diff --git a/owned.sha256 b/evidence/owned.sha256
+similarity index 100%
+rename from owned.sha256
+rename to evidence/owned.sha256
+diff --git a/aborted-before-stop/interruption-request.json b/evidence/owned/aborted-before-stop/interruption-request.json
+similarity index 100%
+rename from aborted-before-stop/interruption-request.json
+rename to evidence/owned/aborted-before-stop/interruption-request.json
+diff --git a/aborted-before-stop/journal.jsonl b/evidence/owned/aborted-before-stop/journal.jsonl
+similarity index 100%
+rename from aborted-before-stop/journal.jsonl
+rename to evidence/owned/aborted-before-stop/journal.jsonl
+diff --git a/aborted-before-stop/operations.txt b/evidence/owned/aborted-before-stop/operations.txt
+similarity index 100%
+rename from aborted-before-stop/operations.txt
+rename to evidence/owned/aborted-before-stop/operations.txt
+diff --git a/attempts.json b/evidence/owned/attempts.json
+similarity index 100%
+rename from attempts.json
+rename to evidence/owned/attempts.json
+diff --git a/control-capacity.jsonl b/evidence/owned/control-capacity.jsonl
+similarity index 100%
+rename from control-capacity.jsonl
+rename to evidence/owned/control-capacity.jsonl
+diff --git a/control-guest.jsonl b/evidence/owned/control-guest.jsonl
+similarity index 100%
+rename from control-guest.jsonl
+rename to evidence/owned/control-guest.jsonl
+diff --git a/cordon/attempt-1797331523565742500.json b/evidence/owned/cordon/attempt-1797331523565742500.json
+similarity index 100%
+rename from cordon/attempt-1797331523565742500.json
+rename to evidence/owned/cordon/attempt-1797331523565742500.json
+diff --git a/cordon/attempt-1797331532128523200.json b/evidence/owned/cordon/attempt-1797331532128523200.json
+similarity index 100%
+rename from cordon/attempt-1797331532128523200.json
+rename to evidence/owned/cordon/attempt-1797331532128523200.json
+diff --git a/cordon/attempt-1797331554897481400.json b/evidence/owned/cordon/attempt-1797331554897481400.json
+similarity index 100%
+rename from cordon/attempt-1797331554897481400.json
+rename to evidence/owned/cordon/attempt-1797331554897481400.json
+diff --git a/cordon/attempt-1797331567507193300.json b/evidence/owned/cordon/attempt-1797331567507193300.json
+similarity index 100%
+rename from cordon/attempt-1797331567507193300.json
+rename to evidence/owned/cordon/attempt-1797331567507193300.json
+diff --git a/cordon/attempt-1797331580141650200.json b/evidence/owned/cordon/attempt-1797331580141650200.json
+similarity index 100%
+rename from cordon/attempt-1797331580141650200.json
+rename to evidence/owned/cordon/attempt-1797331580141650200.json
+diff --git a/cordon/journal.jsonl b/evidence/owned/cordon/journal.jsonl
+similarity index 100%
+rename from cordon/journal.jsonl
+rename to evidence/owned/cordon/journal.jsonl
+diff --git a/cordon/precommit.json b/evidence/owned/cordon/precommit.json
+similarity index 100%
+rename from cordon/precommit.json
+rename to evidence/owned/cordon/precommit.json
+diff --git a/cordon/probe-1797329458106831727.json b/evidence/owned/cordon/probe-1797329458106831727.json
+similarity index 100%
+rename from cordon/probe-1797329458106831727.json
+rename to evidence/owned/cordon/probe-1797329458106831727.json
+diff --git a/cordon/probe-1797330933336092603.json b/evidence/owned/cordon/probe-1797330933336092603.json
+similarity index 100%
+rename from cordon/probe-1797330933336092603.json
+rename to evidence/owned/cordon/probe-1797330933336092603.json
+diff --git a/cordon/probe-1797330968090325867.json b/evidence/owned/cordon/probe-1797330968090325867.json
+similarity index 100%
+rename from cordon/probe-1797330968090325867.json
+rename to evidence/owned/cordon/probe-1797330968090325867.json
+diff --git a/cordon/probe-1797331002663557838.json b/evidence/owned/cordon/probe-1797331002663557838.json
+similarity index 100%
+rename from cordon/probe-1797331002663557838.json
+rename to evidence/owned/cordon/probe-1797331002663557838.json
+diff --git a/cordon/probe-1797331037291071374.json b/evidence/owned/cordon/probe-1797331037291071374.json
+similarity index 100%
+rename from cordon/probe-1797331037291071374.json
+rename to evidence/owned/cordon/probe-1797331037291071374.json
+diff --git a/cordon/probe-1797331072074799364.json b/evidence/owned/cordon/probe-1797331072074799364.json
+similarity index 100%
+rename from cordon/probe-1797331072074799364.json
+rename to evidence/owned/cordon/probe-1797331072074799364.json
+diff --git a/cordon/probe-1797331106875610524.json b/evidence/owned/cordon/probe-1797331106875610524.json
+similarity index 100%
+rename from cordon/probe-1797331106875610524.json
+rename to evidence/owned/cordon/probe-1797331106875610524.json
+diff --git a/cordon/probe-1797331141701637156.json b/evidence/owned/cordon/probe-1797331141701637156.json
+similarity index 100%
+rename from cordon/probe-1797331141701637156.json
+rename to evidence/owned/cordon/probe-1797331141701637156.json
+diff --git a/cordon/probe-1797331176255563870.json b/evidence/owned/cordon/probe-1797331176255563870.json
+similarity index 100%
+rename from cordon/probe-1797331176255563870.json
+rename to evidence/owned/cordon/probe-1797331176255563870.json
+diff --git a/cordon/probe-1797331211011047481.json b/evidence/owned/cordon/probe-1797331211011047481.json
+similarity index 100%
+rename from cordon/probe-1797331211011047481.json
+rename to evidence/owned/cordon/probe-1797331211011047481.json
+diff --git a/cordon/scheduler.jsonl b/evidence/owned/cordon/scheduler.jsonl
+similarity index 100%
+rename from cordon/scheduler.jsonl
+rename to evidence/owned/cordon/scheduler.jsonl
+diff --git a/cordon/test.json b/evidence/owned/cordon/test.json
+similarity index 100%
+rename from cordon/test.json
+rename to evidence/owned/cordon/test.json
+diff --git a/events.jsonl b/evidence/owned/events.jsonl
+similarity index 100%
+rename from events.jsonl
+rename to evidence/owned/events.jsonl
+diff --git a/in-window.json b/evidence/owned/in-window.json
+similarity index 100%
+rename from in-window.json
+rename to evidence/owned/in-window.json
+diff --git a/journal.jsonl b/evidence/owned/journal.jsonl
+similarity index 100%
+rename from journal.jsonl
+rename to evidence/owned/journal.jsonl
+diff --git a/observations/after-provider-settle-status.json b/evidence/owned/observations/after-provider-settle-status.json
+similarity index 100%
+rename from observations/after-provider-settle-status.json
+rename to evidence/owned/observations/after-provider-settle-status.json
+diff --git a/observations/all-charges.json b/evidence/owned/observations/all-charges.json
+similarity index 100%
+rename from observations/all-charges.json
+rename to evidence/owned/observations/all-charges.json
+diff --git a/observations/approval-at-creation.json b/evidence/owned/observations/approval-at-creation.json
+similarity index 100%
+rename from observations/approval-at-creation.json
+rename to evidence/owned/observations/approval-at-creation.json
+diff --git a/observations/cleaned.json b/evidence/owned/observations/cleaned.json
+similarity index 100%
+rename from observations/cleaned.json
+rename to evidence/owned/observations/cleaned.json
+diff --git a/observations/close-scan-1797332029722995200.json b/evidence/owned/observations/close-scan-1797332029722995200.json
+similarity index 100%
+rename from observations/close-scan-1797332029722995200.json
+rename to evidence/owned/observations/close-scan-1797332029722995200.json
+diff --git a/observations/close-scan-1797338463142921300.json b/evidence/owned/observations/close-scan-1797338463142921300.json
+similarity index 100%
+rename from observations/close-scan-1797338463142921300.json
+rename to evidence/owned/observations/close-scan-1797338463142921300.json
+diff --git a/observations/close-scan-1797338552179198200.json b/evidence/owned/observations/close-scan-1797338552179198200.json
+similarity index 100%
+rename from observations/close-scan-1797338552179198200.json
+rename to evidence/owned/observations/close-scan-1797338552179198200.json
+diff --git a/observations/close-scan-1797338626154466400.json b/evidence/owned/observations/close-scan-1797338626154466400.json
+similarity index 100%
+rename from observations/close-scan-1797338626154466400.json
+rename to evidence/owned/observations/close-scan-1797338626154466400.json
+diff --git a/observations/close-scan-1797338703198054600.json b/evidence/owned/observations/close-scan-1797338703198054600.json
+similarity index 100%
+rename from observations/close-scan-1797338703198054600.json
+rename to evidence/owned/observations/close-scan-1797338703198054600.json
+diff --git a/observations/close-scan-1797338783215857000.json b/evidence/owned/observations/close-scan-1797338783215857000.json
+similarity index 100%
+rename from observations/close-scan-1797338783215857000.json
+rename to evidence/owned/observations/close-scan-1797338783215857000.json
+diff --git a/observations/close-scan-1797338862841400300.json b/evidence/owned/observations/close-scan-1797338862841400300.json
+similarity index 100%
+rename from observations/close-scan-1797338862841400300.json
+rename to evidence/owned/observations/close-scan-1797338862841400300.json
+diff --git a/observations/close-scan-1797338942959572100.json b/evidence/owned/observations/close-scan-1797338942959572100.json
+similarity index 100%
+rename from observations/close-scan-1797338942959572100.json
+rename to evidence/owned/observations/close-scan-1797338942959572100.json
+diff --git a/observations/close-scan-1797339022787310600.json b/evidence/owned/observations/close-scan-1797339022787310600.json
+similarity index 100%
+rename from observations/close-scan-1797339022787310600.json
+rename to evidence/owned/observations/close-scan-1797339022787310600.json
+diff --git a/observations/close-scan-1797339102961661800.json b/evidence/owned/observations/close-scan-1797339102961661800.json
+similarity index 100%
+rename from observations/close-scan-1797339102961661800.json
+rename to evidence/owned/observations/close-scan-1797339102961661800.json
+diff --git a/observations/close-scan-1797339287636549800.json b/evidence/owned/observations/close-scan-1797339287636549800.json
+similarity index 100%
+rename from observations/close-scan-1797339287636549800.json
+rename to evidence/owned/observations/close-scan-1797339287636549800.json
+diff --git a/observations/close-scan-1797339358835722200.json b/evidence/owned/observations/close-scan-1797339358835722200.json
+similarity index 100%
+rename from observations/close-scan-1797339358835722200.json
+rename to evidence/owned/observations/close-scan-1797339358835722200.json
+diff --git a/observations/close-scan-1797339468145082300.json b/evidence/owned/observations/close-scan-1797339468145082300.json
+similarity index 100%
+rename from observations/close-scan-1797339468145082300.json
+rename to evidence/owned/observations/close-scan-1797339468145082300.json
+diff --git a/observations/crosscheck.json b/evidence/owned/observations/crosscheck.json
+similarity index 100%
+rename from observations/crosscheck.json
+rename to evidence/owned/observations/crosscheck.json
+diff --git a/observations/early-restart-http-1797316868107945000.json b/evidence/owned/observations/early-restart-http-1797316868107945000.json
+similarity index 100%
+rename from observations/early-restart-http-1797316868107945000.json
+rename to evidence/owned/observations/early-restart-http-1797316868107945000.json
+diff --git a/observations/exit-check-after-deadline.json b/evidence/owned/observations/exit-check-after-deadline.json
+similarity index 100%
+rename from observations/exit-check-after-deadline.json
+rename to evidence/owned/observations/exit-check-after-deadline.json
+diff --git a/observations/exit-check-deadline.json b/evidence/owned/observations/exit-check-deadline.json
+similarity index 100%
+rename from observations/exit-check-deadline.json
+rename to evidence/owned/observations/exit-check-deadline.json
+diff --git a/observations/exit-check-partial.json b/evidence/owned/observations/exit-check-partial.json
+similarity index 100%
+rename from observations/exit-check-partial.json
+rename to evidence/owned/observations/exit-check-partial.json
+diff --git a/observations/exit-check-provider-settle-2.json b/evidence/owned/observations/exit-check-provider-settle-2.json
+similarity index 100%
+rename from observations/exit-check-provider-settle-2.json
+rename to evidence/owned/observations/exit-check-provider-settle-2.json
+diff --git a/observations/exit-check-provider-settle.json b/evidence/owned/observations/exit-check-provider-settle.json
+similarity index 100%
+rename from observations/exit-check-provider-settle.json
+rename to evidence/owned/observations/exit-check-provider-settle.json
+diff --git a/observations/exit-check-settle-progress.json b/evidence/owned/observations/exit-check-settle-progress.json
+similarity index 100%
+rename from observations/exit-check-settle-progress.json
+rename to evidence/owned/observations/exit-check-settle-progress.json
+diff --git a/observations/exit-check-withdrawn.json b/evidence/owned/observations/exit-check-withdrawn.json
+similarity index 100%
+rename from observations/exit-check-withdrawn.json
+rename to evidence/owned/observations/exit-check-withdrawn.json
+diff --git a/observations/initial-http-1797295054133403300.json b/evidence/owned/observations/initial-http-1797295054133403300.json
+similarity index 100%
+rename from observations/initial-http-1797295054133403300.json
+rename to evidence/owned/observations/initial-http-1797295054133403300.json
+diff --git a/observations/initial-status.json b/evidence/owned/observations/initial-status.json
+similarity index 100%
+rename from observations/initial-status.json
+rename to evidence/owned/observations/initial-status.json
+diff --git a/observations/late-finality-1797324075652770300.json b/evidence/owned/observations/late-finality-1797324075652770300.json
+similarity index 100%
+rename from observations/late-finality-1797324075652770300.json
+rename to evidence/owned/observations/late-finality-1797324075652770300.json
+diff --git a/observations/late-finality-1797324091342800900.json b/evidence/owned/observations/late-finality-1797324091342800900.json
+similarity index 100%
+rename from observations/late-finality-1797324091342800900.json
+rename to evidence/owned/observations/late-finality-1797324091342800900.json
+diff --git a/observations/late-finality-1797324106965130900.json b/evidence/owned/observations/late-finality-1797324106965130900.json
+similarity index 100%
+rename from observations/late-finality-1797324106965130900.json
+rename to evidence/owned/observations/late-finality-1797324106965130900.json
+diff --git a/observations/late-finality-1797324122582553900.json b/evidence/owned/observations/late-finality-1797324122582553900.json
+similarity index 100%
+rename from observations/late-finality-1797324122582553900.json
+rename to evidence/owned/observations/late-finality-1797324122582553900.json
+diff --git a/observations/late-finality-1797324138202573800.json b/evidence/owned/observations/late-finality-1797324138202573800.json
+similarity index 100%
+rename from observations/late-finality-1797324138202573800.json
+rename to evidence/owned/observations/late-finality-1797324138202573800.json
+diff --git a/observations/late-finality-1797324153827914300.json b/evidence/owned/observations/late-finality-1797324153827914300.json
+similarity index 100%
+rename from observations/late-finality-1797324153827914300.json
+rename to evidence/owned/observations/late-finality-1797324153827914300.json
+diff --git a/observations/late-finality-1797339903022319000.json b/evidence/owned/observations/late-finality-1797339903022319000.json
+similarity index 100%
+rename from observations/late-finality-1797339903022319000.json
+rename to evidence/owned/observations/late-finality-1797339903022319000.json
+diff --git a/observations/late-finality-1797339919411235600.json b/evidence/owned/observations/late-finality-1797339919411235600.json
+similarity index 100%
+rename from observations/late-finality-1797339919411235600.json
+rename to evidence/owned/observations/late-finality-1797339919411235600.json
+diff --git a/observations/late-finality-1797339935585634700.json b/evidence/owned/observations/late-finality-1797339935585634700.json
+similarity index 100%
+rename from observations/late-finality-1797339935585634700.json
+rename to evidence/owned/observations/late-finality-1797339935585634700.json
+diff --git a/observations/late-finality-1797339951772796200.json b/evidence/owned/observations/late-finality-1797339951772796200.json
+similarity index 100%
+rename from observations/late-finality-1797339951772796200.json
+rename to evidence/owned/observations/late-finality-1797339951772796200.json
+diff --git a/observations/payments-miss.json b/evidence/owned/observations/payments-miss.json
+similarity index 100%
+rename from observations/payments-miss.json
+rename to evidence/owned/observations/payments-miss.json
+diff --git a/observations/payments-recovery.json b/evidence/owned/observations/payments-recovery.json
+similarity index 100%
+rename from observations/payments-recovery.json
+rename to evidence/owned/observations/payments-recovery.json
+diff --git a/observations/payments-scheduler.json b/evidence/owned/observations/payments-scheduler.json
+similarity index 100%
+rename from observations/payments-scheduler.json
+rename to evidence/owned/observations/payments-scheduler.json
+diff --git a/observations/post-final-call-status.json b/evidence/owned/observations/post-final-call-status.json
+similarity index 100%
+rename from observations/post-final-call-status.json
+rename to evidence/owned/observations/post-final-call-status.json
+diff --git a/observations/postcreate-status.json b/evidence/owned/observations/postcreate-status.json
+similarity index 100%
+rename from observations/postcreate-status.json
+rename to evidence/owned/observations/postcreate-status.json
+diff --git a/observations/pre-enroll-control-1797294854-status.json b/evidence/owned/observations/pre-enroll-control-1797294854-status.json
+similarity index 100%
+rename from observations/pre-enroll-control-1797294854-status.json
+rename to evidence/owned/observations/pre-enroll-control-1797294854-status.json
+diff --git a/observations/pre-enroll-target-1797294525-status.json b/evidence/owned/observations/pre-enroll-target-1797294525-status.json
+similarity index 100%
+rename from observations/pre-enroll-target-1797294525-status.json
+rename to evidence/owned/observations/pre-enroll-target-1797294525-status.json
+diff --git a/observations/pre-enroll-target-1797294806-status.json b/evidence/owned/observations/pre-enroll-target-1797294806-status.json
+similarity index 100%
+rename from observations/pre-enroll-target-1797294806-status.json
+rename to evidence/owned/observations/pre-enroll-target-1797294806-status.json
+diff --git a/observations/pre-fund-None-1797294423-status.json b/evidence/owned/observations/pre-fund-None-1797294423-status.json
+similarity index 100%
+rename from observations/pre-fund-None-1797294423-status.json
+rename to evidence/owned/observations/pre-fund-None-1797294423-status.json
+diff --git a/observations/pre-register-control-1797294319-status.json b/evidence/owned/observations/pre-register-control-1797294319-status.json
+similarity index 100%
+rename from observations/pre-register-control-1797294319-status.json
+rename to evidence/owned/observations/pre-register-control-1797294319-status.json
+diff --git a/observations/pre-register-target-1797294221-status.json b/evidence/owned/observations/pre-register-target-1797294221-status.json
+similarity index 100%
+rename from observations/pre-register-target-1797294221-status.json
+rename to evidence/owned/observations/pre-register-target-1797294221-status.json
+diff --git a/observations/probe-1797309242901234747.json b/evidence/owned/observations/probe-1797309242901234747.json
+similarity index 100%
+rename from observations/probe-1797309242901234747.json
+rename to evidence/owned/observations/probe-1797309242901234747.json
+diff --git a/observations/probe-1797316470640945258.json b/evidence/owned/observations/probe-1797316470640945258.json
+similarity index 100%
+rename from observations/probe-1797316470640945258.json
+rename to evidence/owned/observations/probe-1797316470640945258.json
+diff --git a/observations/probe-1797316505198919955.json b/evidence/owned/observations/probe-1797316505198919955.json
+similarity index 100%
+rename from observations/probe-1797316505198919955.json
+rename to evidence/owned/observations/probe-1797316505198919955.json
+diff --git a/observations/probe-1797316539663922928.json b/evidence/owned/observations/probe-1797316539663922928.json
+similarity index 100%
+rename from observations/probe-1797316539663922928.json
+rename to evidence/owned/observations/probe-1797316539663922928.json
+diff --git a/observations/probe-1797316574276628887.json b/evidence/owned/observations/probe-1797316574276628887.json
+similarity index 100%
+rename from observations/probe-1797316574276628887.json
+rename to evidence/owned/observations/probe-1797316574276628887.json
+diff --git a/observations/probe-1797316609007656621.json b/evidence/owned/observations/probe-1797316609007656621.json
+similarity index 100%
+rename from observations/probe-1797316609007656621.json
+rename to evidence/owned/observations/probe-1797316609007656621.json
+diff --git a/observations/probe-1797316643367503444.json b/evidence/owned/observations/probe-1797316643367503444.json
+similarity index 100%
+rename from observations/probe-1797316643367503444.json
+rename to evidence/owned/observations/probe-1797316643367503444.json
+diff --git a/observations/probe-1797316677941136887.json b/evidence/owned/observations/probe-1797316677941136887.json
+similarity index 100%
+rename from observations/probe-1797316677941136887.json
+rename to evidence/owned/observations/probe-1797316677941136887.json
+diff --git a/observations/probe-1797316712489672039.json b/evidence/owned/observations/probe-1797316712489672039.json
+similarity index 100%
+rename from observations/probe-1797316712489672039.json
+rename to evidence/owned/observations/probe-1797316712489672039.json
+diff --git a/observations/probe-1797316746841380578.json b/evidence/owned/observations/probe-1797316746841380578.json
+similarity index 100%
+rename from observations/probe-1797316746841380578.json
+rename to evidence/owned/observations/probe-1797316746841380578.json
+diff --git a/observations/probe-1797316781561318338.json b/evidence/owned/observations/probe-1797316781561318338.json
+similarity index 100%
+rename from observations/probe-1797316781561318338.json
+rename to evidence/owned/observations/probe-1797316781561318338.json
+diff --git a/observations/retired-status.json b/evidence/owned/observations/retired-status.json
+similarity index 100%
+rename from observations/retired-status.json
+rename to evidence/owned/observations/retired-status.json
+diff --git a/observations/review-1797295007467157600.json b/evidence/owned/observations/review-1797295007467157600.json
+similarity index 100%
+rename from observations/review-1797295007467157600.json
+rename to evidence/owned/observations/review-1797295007467157600.json
+diff --git a/observations/review-1797295052801560800.json b/evidence/owned/observations/review-1797295052801560800.json
+similarity index 100%
+rename from observations/review-1797295052801560800.json
+rename to evidence/owned/observations/review-1797295052801560800.json
+diff --git a/observations/review-1797295101112205600.json b/evidence/owned/observations/review-1797295101112205600.json
+similarity index 100%
+rename from observations/review-1797295101112205600.json
+rename to evidence/owned/observations/review-1797295101112205600.json
+diff --git a/observations/review-1797295190829382200.json b/evidence/owned/observations/review-1797295190829382200.json
+similarity index 100%
+rename from observations/review-1797295190829382200.json
+rename to evidence/owned/observations/review-1797295190829382200.json
+diff --git a/observations/stale-1797295142240034100.json b/evidence/owned/observations/stale-1797295142240034100.json
+similarity index 100%
+rename from observations/stale-1797295142240034100.json
+rename to evidence/owned/observations/stale-1797295142240034100.json
+diff --git a/observations/terminated-status.json b/evidence/owned/observations/terminated-status.json
+similarity index 100%
+rename from observations/terminated-status.json
+rename to evidence/owned/observations/terminated-status.json
+diff --git a/observations/txs-creation.json b/evidence/owned/observations/txs-creation.json
+similarity index 100%
+rename from observations/txs-creation.json
+rename to evidence/owned/observations/txs-creation.json
+diff --git a/observations/txs-final.json b/evidence/owned/observations/txs-final.json
+similarity index 100%
+rename from observations/txs-final.json
+rename to evidence/owned/observations/txs-final.json
+diff --git a/observations/watch-activation-1797295246650212400.json b/evidence/owned/observations/watch-activation-1797295246650212400.json
+similarity index 100%
+rename from observations/watch-activation-1797295246650212400.json
+rename to evidence/owned/observations/watch-activation-1797295246650212400.json
+diff --git a/observations/watch-baseline-1797308745086803700.json b/evidence/owned/observations/watch-baseline-1797308745086803700.json
+similarity index 100%
+rename from observations/watch-baseline-1797308745086803700.json
+rename to evidence/owned/observations/watch-baseline-1797308745086803700.json
+diff --git a/observations/watch-baseline2-1797309106099878200.json b/evidence/owned/observations/watch-baseline2-1797309106099878200.json
+similarity index 100%
+rename from observations/watch-baseline2-1797309106099878200.json
+rename to evidence/owned/observations/watch-baseline2-1797309106099878200.json
+diff --git a/observations/watch-baseline2-1797309119398064500.json b/evidence/owned/observations/watch-baseline2-1797309119398064500.json
+similarity index 100%
+rename from observations/watch-baseline2-1797309119398064500.json
+rename to evidence/owned/observations/watch-baseline2-1797309119398064500.json
+diff --git a/observations/watch-baseline2-1797309149358281800.json b/evidence/owned/observations/watch-baseline2-1797309149358281800.json
+similarity index 100%
+rename from observations/watch-baseline2-1797309149358281800.json
+rename to evidence/owned/observations/watch-baseline2-1797309149358281800.json
+diff --git a/observations/watch-miss-1797316823306216700.json b/evidence/owned/observations/watch-miss-1797316823306216700.json
+similarity index 100%
+rename from observations/watch-miss-1797316823306216700.json
+rename to evidence/owned/observations/watch-miss-1797316823306216700.json
+diff --git a/observations/watch-miss-1797316855945619400.json b/evidence/owned/observations/watch-miss-1797316855945619400.json
+similarity index 100%
+rename from observations/watch-miss-1797316855945619400.json
+rename to evidence/owned/observations/watch-miss-1797316855945619400.json
+diff --git a/observations/watch-recovery-1797323761819563900.json b/evidence/owned/observations/watch-recovery-1797323761819563900.json
+similarity index 100%
+rename from observations/watch-recovery-1797323761819563900.json
+rename to evidence/owned/observations/watch-recovery-1797323761819563900.json
+diff --git a/observations/watch-recovery-1797323788175656000.json b/evidence/owned/observations/watch-recovery-1797323788175656000.json
+similarity index 100%
+rename from observations/watch-recovery-1797323788175656000.json
+rename to evidence/owned/observations/watch-recovery-1797323788175656000.json
+diff --git a/observations/watch-recovery-1797323835158044900.json b/evidence/owned/observations/watch-recovery-1797323835158044900.json
+similarity index 100%
+rename from observations/watch-recovery-1797323835158044900.json
+rename to evidence/owned/observations/watch-recovery-1797323835158044900.json
+diff --git a/observations/watch-recovery-1797323881645553200.json b/evidence/owned/observations/watch-recovery-1797323881645553200.json
+similarity index 100%
+rename from observations/watch-recovery-1797323881645553200.json
+rename to evidence/owned/observations/watch-recovery-1797323881645553200.json
+diff --git a/observations/watch-recovery-1797323907884901400.json b/evidence/owned/observations/watch-recovery-1797323907884901400.json
+similarity index 100%
+rename from observations/watch-recovery-1797323907884901400.json
+rename to evidence/owned/observations/watch-recovery-1797323907884901400.json
+diff --git a/observations/watch-recovery-1797323954189875300.json b/evidence/owned/observations/watch-recovery-1797323954189875300.json
+similarity index 100%
+rename from observations/watch-recovery-1797323954189875300.json
+rename to evidence/owned/observations/watch-recovery-1797323954189875300.json
+diff --git a/observations/watch-recovery-1797324001158932400.json b/evidence/owned/observations/watch-recovery-1797324001158932400.json
+similarity index 100%
+rename from observations/watch-recovery-1797324001158932400.json
+rename to evidence/owned/observations/watch-recovery-1797324001158932400.json
+diff --git a/operations.txt b/evidence/owned/operations.txt
+similarity index 100%
+rename from operations.txt
+rename to evidence/owned/operations.txt
+diff --git a/run.json b/evidence/owned/run.json
+similarity index 100%
+rename from run.json
+rename to evidence/owned/run.json
+diff --git a/setup/control-observer.jsonl b/evidence/owned/setup/control-observer.jsonl
+similarity index 100%
+rename from setup/control-observer.jsonl
+rename to evidence/owned/setup/control-observer.jsonl
+diff --git a/setup/target-observer.jsonl b/evidence/owned/setup/target-observer.jsonl
+similarity index 100%
+rename from setup/target-observer.jsonl
+rename to evidence/owned/setup/target-observer.jsonl
+diff --git a/target-capacity.jsonl b/evidence/owned/target-capacity.jsonl
+similarity index 100%
+rename from target-capacity.jsonl
+rename to evidence/owned/target-capacity.jsonl
+diff --git a/target-guest.jsonl b/evidence/owned/target-guest.jsonl
+similarity index 100%
+rename from target-guest.jsonl
+rename to evidence/owned/target-guest.jsonl
+diff --git a/target.upload-failure.json b/evidence/owned/target.upload-failure.json
+similarity index 100%
+rename from target.upload-failure.json
+rename to evidence/owned/target.upload-failure.json
+diff --git a/preflight.sha256 b/evidence/preflight.sha256
+similarity index 100%
+rename from preflight.sha256
+rename to evidence/preflight.sha256
+diff --git a/preflight/addresses.json b/evidence/preflight/addresses.json
+similarity index 100%
+rename from preflight/addresses.json
+rename to evidence/preflight/addresses.json
+diff --git a/preflight/attempts.json b/evidence/preflight/attempts.json
+similarity index 100%
+rename from preflight/attempts.json
+rename to evidence/preflight/attempts.json
+diff --git a/preflight/funds.json b/evidence/preflight/funds.json
+similarity index 100%
+rename from preflight/funds.json
+rename to evidence/preflight/funds.json
+diff --git a/preflight/heads.json b/evidence/preflight/heads.json
+similarity index 100%
+rename from preflight/heads.json
+rename to evidence/preflight/heads.json
+diff --git a/preflight/lifecycle.json b/evidence/preflight/lifecycle.json
+similarity index 100%
+rename from preflight/lifecycle.json
+rename to evidence/preflight/lifecycle.json
+diff --git a/preflight/recheck.json b/evidence/preflight/recheck.json
+similarity index 100%
+rename from preflight/recheck.json
+rename to evidence/preflight/recheck.json
+diff --git a/preflight/settings.json b/evidence/preflight/settings.json
+similarity index 100%
+rename from preflight/settings.json
+rename to evidence/preflight/settings.json
+diff --git a/prelaunch.sha256 b/evidence/prelaunch.sha256
+similarity index 100%
+rename from prelaunch.sha256
+rename to evidence/prelaunch.sha256
+diff --git a/prelaunch/api.json b/evidence/prelaunch/api.json
+similarity index 100%
+rename from prelaunch/api.json
+rename to evidence/prelaunch/api.json
+diff --git a/prelaunch/cli.json b/evidence/prelaunch/cli.json
+similarity index 100%
+rename from prelaunch/cli.json
+rename to evidence/prelaunch/cli.json
+diff --git a/prelaunch/wallets.json b/evidence/prelaunch/wallets.json
+similarity index 100%
+rename from prelaunch/wallets.json
+rename to evidence/prelaunch/wallets.json
+diff --git a/prospective.sha256 b/evidence/prospective.sha256
+similarity index 100%
+rename from prospective.sha256
+rename to evidence/prospective.sha256
+diff --git a/prospective/freeze.json b/evidence/prospective/freeze.json
+similarity index 100%
+rename from prospective/freeze.json
+rename to evidence/prospective/freeze.json
+diff --git a/prospective/observations/1797218771079981400.json b/evidence/prospective/observations/1797218771079981400.json
+similarity index 100%
+rename from prospective/observations/1797218771079981400.json
+rename to evidence/prospective/observations/1797218771079981400.json
+diff --git a/prospective/observations/1797219752231500000.json b/evidence/prospective/observations/1797219752231500000.json
+similarity index 100%
+rename from prospective/observations/1797219752231500000.json
+rename to evidence/prospective/observations/1797219752231500000.json
+diff --git a/prospective/observations/1797219864061619800.json b/evidence/prospective/observations/1797219864061619800.json
+similarity index 100%
+rename from prospective/observations/1797219864061619800.json
+rename to evidence/prospective/observations/1797219864061619800.json
+diff --git a/prospective/observations/1797219975955692500.json b/evidence/prospective/observations/1797219975955692500.json
+similarity index 100%
+rename from prospective/observations/1797219975955692500.json
+rename to evidence/prospective/observations/1797219975955692500.json
+diff --git a/prospective/observations/1797220098984647300.json b/evidence/prospective/observations/1797220098984647300.json
+similarity index 100%
+rename from prospective/observations/1797220098984647300.json
+rename to evidence/prospective/observations/1797220098984647300.json
+diff --git a/prospective/observations/1797220593384104900.json b/evidence/prospective/observations/1797220593384104900.json
+similarity index 100%
+rename from prospective/observations/1797220593384104900.json
+rename to evidence/prospective/observations/1797220593384104900.json
+diff --git a/prospective/observations/1797220705081840300.json b/evidence/prospective/observations/1797220705081840300.json
+similarity index 100%
+rename from prospective/observations/1797220705081840300.json
+rename to evidence/prospective/observations/1797220705081840300.json
+diff --git a/prospective/observations/1797220816800119600.json b/evidence/prospective/observations/1797220816800119600.json
+similarity index 100%
+rename from prospective/observations/1797220816800119600.json
+rename to evidence/prospective/observations/1797220816800119600.json
+diff --git a/prospective/observations/1797220940345008800.json b/evidence/prospective/observations/1797220940345008800.json
+similarity index 100%
+rename from prospective/observations/1797220940345008800.json
+rename to evidence/prospective/observations/1797220940345008800.json
+diff --git a/prospective/observations/1797221491970312100.json b/evidence/prospective/observations/1797221491970312100.json
+similarity index 100%
+rename from prospective/observations/1797221491970312100.json
+rename to evidence/prospective/observations/1797221491970312100.json
+diff --git a/prospective/observations/1797221603883098500.json b/evidence/prospective/observations/1797221603883098500.json
+similarity index 100%
+rename from prospective/observations/1797221603883098500.json
+rename to evidence/prospective/observations/1797221603883098500.json
+diff --git a/prospective/observations/1797221715624956100.json b/evidence/prospective/observations/1797221715624956100.json
+similarity index 100%
+rename from prospective/observations/1797221715624956100.json
+rename to evidence/prospective/observations/1797221715624956100.json
+diff --git a/prospective/observations/1797221849443215600.json b/evidence/prospective/observations/1797221849443215600.json
+similarity index 100%
+rename from prospective/observations/1797221849443215600.json
+rename to evidence/prospective/observations/1797221849443215600.json
+diff --git a/prospective/observations/1797221972507971400.json b/evidence/prospective/observations/1797221972507971400.json
+similarity index 100%
+rename from prospective/observations/1797221972507971400.json
+rename to evidence/prospective/observations/1797221972507971400.json
+diff --git a/prospective/rule.md b/evidence/prospective/rule.md
+similarity index 100%
+rename from prospective/rule.md
+rename to evidence/prospective/rule.md
+diff --git a/setup.sha256 b/evidence/setup.sha256
+similarity index 100%
+rename from setup.sha256
+rename to evidence/setup.sha256
+diff --git a/setup/console.json b/evidence/setup/console.json
+similarity index 100%
+rename from setup/console.json
+rename to evidence/setup/console.json
+diff --git a/setup/pre-funding.json b/evidence/setup/pre-funding.json
+similarity index 100%
+rename from setup/pre-funding.json
+rename to evidence/setup/pre-funding.json
+diff --git a/setup/quorum1-chainlove.json b/evidence/setup/quorum1-chainlove.json
+similarity index 100%
+rename from setup/quorum1-chainlove.json
+rename to evidence/setup/quorum1-chainlove.json
+diff --git a/setup/quorum1-drpc.json b/evidence/setup/quorum1-drpc.json
+similarity index 100%
+rename from setup/quorum1-drpc.json
+rename to evidence/setup/quorum1-drpc.json
+diff --git a/setup/quorum1-glif.json b/evidence/setup/quorum1-glif.json
+similarity index 100%
+rename from setup/quorum1-glif.json
+rename to evidence/setup/quorum1-glif.json
+diff --git a/setup/receipts.json b/evidence/setup/receipts.json
+similarity index 100%
+rename from setup/receipts.json
+rename to evidence/setup/receipts.json
+diff --git a/setup/recheck.json b/evidence/setup/recheck.json
+similarity index 100%
+rename from setup/recheck.json
+rename to evidence/setup/recheck.json
+diff --git a/setup/regressed.json b/evidence/setup/regressed.json
+similarity index 100%
+rename from setup/regressed.json
+rename to evidence/setup/regressed.json

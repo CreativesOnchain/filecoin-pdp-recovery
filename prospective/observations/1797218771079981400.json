@@ -1,0 +1,164 @@
+{
+ "started": "2026-12-14T03:26:09+00:00",
+ "ended": "2026-12-14T03:26:11+00:00",
+ "rpc": [
+  [
+   "eth_chainId",
+   [],
+   "0x13a"
+  ],
+  [
+   "eth_getBlockByNumber",
+   [
+    "finalized",
+    false
+   ],
+   {
+    "hash": "0xc82e5304e0f444cf2a710049a60b9790e495e333b19d3f39165dde94b9056b1e",
+    "parentHash": "0x258cf8653a28239a3860aec0dc833941ffbf878bbd73676af391ebd4357a16a9",
+    "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+    "miner": "0x0000000000000000000000000000000000000000",
+    "stateRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "transactionsRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "receiptsRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "logsBloom": "0x8000820800011800000400000000000000000100000000001080000004000000840030010200000010001000000000008000000101200000000041000024800001008000002000040000080800000000000010000020000800000000400000100000102202000060008000000000080000000200800000000000001000404000000080082001208008010080800210000000000000002000000000000800060003202004000001000000008000c00000000000000000000000000481000000024100000300002020004000001002000100000000a040000000005000000020000010048000000408020200800000000000000040000000004000000000800008",
+    "difficulty": "0x0",
+    "totalDifficulty": "0x0",
+    "number": "0x652bfc",
+    "gasLimit": "0x14f46b0400",
+    "gasUsed": "0x148ba32ea",
+    "timestamp": "0x6b1f5fe8",
+    "extraData": "0x",
+    "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce": "0x0000000000000000",
+    "baseFeePerGas": "0x64",
+    "size": "0x0",
+    "transactions": [
+     "0x0fde7a8acbccb8525d6b45533c159dbba98a8afef9d55e93b9718a37875a0954",
+     "0x35038ad51b84eba0fca0858af2219980e6f50f6ddf79192bf46ca0093d549961",
+     "0xf021763850eae6cc6884db2ae5fe0c218967844413173e480633246829d643f4",
+     "0x6e69eb674112c83b0e43d14daefde793110608119f43a826f56b938c3674ce8a",
+     "0xbb79b6aa0e68674c70c79c1eacb5e261a92eb0790d7ee1c2da5f2af739629a2a",
+     "0xe8f79cc727128ff5aebd561d83d80a8f8c1d4c665c8e7119856558c763e8239a",
+     "0xa4a1b8e32c8ee04b90bdc15e11d3e9e8644d3346c2911e476fc7b652cecda4b8"
+    ],
+    "uncles": []
+   }
+  ],
+  [
+   "eth_getBlockByNumber",
+   [
+    "0x652bfc",
+    false
+   ],
+   {
+    "hash": "0xc82e5304e0f444cf2a710049a60b9790e495e333b19d3f39165dde94b9056b1e",
+    "parentHash": "0x258cf8653a28239a3860aec0dc833941ffbf878bbd73676af391ebd4357a16a9",
+    "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+    "miner": "0x0000000000000000000000000000000000000000",
+    "stateRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "transactionsRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "receiptsRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "logsBloom": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "difficulty": "0x0",
+    "totalDifficulty": "0x0",
+    "number": "0x652bfc",
+    "gasLimit": "0x14f46b0400",
+    "gasUsed": "0x148ba32ea",
+    "timestamp": "0x6b1f5fe8",
+    "extraData": "0x",
+    "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "nonce": "0x0000000000000000",
+    "baseFeePerGas": "0x64",
+    "size": "0x0",
+    "transactions": [
+     "0x0fde7a8acbccb8525d6b45533c159dbba98a8afef9d55e93b9718a37875a0954",
+     "0x35038ad51b84eba0fca0858af2219980e6f50f6ddf79192bf46ca0093d549961",
+     "0xf021763850eae6cc6884db2ae5fe0c218967844413173e480633246829d643f4",
+     "0x6e69eb674112c83b0e43d14daefde793110608119f43a826f56b938c3674ce8a",
+     "0xbb79b6aa0e68674c70c79c1eacb5e261a92eb0790d7ee1c2da5f2af739629a2a",
+     "0xe8f79cc727128ff5aebd561d83d80a8f8c1d4c665c8e7119856558c763e8239a",
+     "0xa4a1b8e32c8ee04b90bdc15e11d3e9e8644d3346c2911e476fc7b652cecda4b8"
+    ],
+    "uncles": []
+   }
+  ]
+ ],
+ "rows": [
+  {
+   "dataset": 1590,
+   "provider": 13,
+   "rail": 2674,
+   "activation": 6354009,
+   "period": 95,
+   "opens": 6630429,
+   "deadline": 6630489,
+   "height": 6630396,
+   "decision": "INCONCLUSIVE",
+   "reason": "NOT_OPEN",
+   "accepted": null,
+   "tx": null,
+   "timestamp": null
+  },
+  {
+   "dataset": 1534,
+   "provider": 5,
+   "rail": 2608,
+   "activation": 6316597,
+   "period": 108,
+   "opens": 6630457,
+   "deadline": 6630517,
+   "height": 6630396,
+   "decision": "INCONCLUSIVE",
+   "reason": "NOT_OPEN",
+   "accepted": null,
+   "tx": null,
+   "timestamp": null
+  },
+  {
+   "dataset": 1940,
+   "provider": 1,
+   "rail": 3436,
+   "activation": 6544147,
+   "period": 29,
+   "opens": 6630487,
+   "deadline": 6630547,
+   "height": 6630396,
+   "decision": "INCONCLUSIVE",
+   "reason": "NOT_OPEN",
+   "accepted": null,
+   "tx": null,
+   "timestamp": null
+  },
+  {
+   "dataset": 1941,
+   "provider": 5,
+   "rail": 3051,
+   "activation": 6544147,
+   "period": 29,
+   "opens": 6630487,
+   "deadline": 6630547,
+   "height": 6630396,
+   "decision": "INCONCLUSIVE",
+   "reason": "NOT_OPEN",
+   "accepted": null,
+   "tx": null,
+   "timestamp": null
+  },
+  {
+   "dataset": 1928,
+   "provider": 5,
+   "rail": 3038,
+   "activation": 6541275,
+   "period": 30,
+   "opens": 6630495,
+   "deadline": 6630555,
+   "height": 6630396,
+   "decision": "INCONCLUSIVE",
+   "reason": "NOT_OPEN",
+   "accepted": null,
+   "tx": null,
+   "timestamp": null
+  }
+ ]
+}

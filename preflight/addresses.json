@@ -1,0 +1,14 @@
+{
+  "target": {
+    "address": "0x90825432B57080DcC2Ed6bEc0eFfd970b87C32E5",
+    "delegated": "t410fscbfimvvocanzqxnnpwa576zoc4hymxfwdxnn7q"
+  },
+  "control": {
+    "address": "0x2702F9554DBF927d03752f2e734f0d40bA843131",
+    "delegated": "t410fe4bpsvknx6jh2a3vf4xhgtynic5iimjr5eofq6y"
+  },
+  "client": {
+    "address": "0x53eA30E0826D6BD1bc91C3Fb263Cd3E66abF0372",
+    "delegated": "t410fkpvdbyecnvv5dperyp5smpgt4zvl6a3sdr2ryay"
+  }
+}

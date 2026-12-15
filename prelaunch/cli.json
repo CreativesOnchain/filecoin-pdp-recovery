@@ -1,0 +1,21 @@
+{
+  "observed": "2026-12-14T20:44:10.354072+00:00",
+  "billing_enabled": true,
+  "quota": {
+    "CPUS": 200.0,
+    "DISKS_TOTAL_GB": 2048.0,
+    "SSD_TOTAL_GB": 250.0,
+    "IN_USE_ADDRESSES": 8.0,
+    "INSTANCES": 24.0,
+    "CPUS_ALL_REGIONS": 12.0
+  },
+  "missing_services": [],
+  "machine": "e2-standard-4",
+  "inventory": {
+    "instances": 0,
+    "disks": 0,
+    "addresses": 0,
+    "snapshots": 0
+  },
+  "missing_permissions": []
+}

@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-14T20:45:11Z",
+  "action": "cloud preflight",
+  "active": true,
+  "billed_project": true,
+  "quota": {
+    "CPUS": 200,
+    "DISKS_TOTAL_GB": 2048,
+    "SSD_TOTAL_GB": 250,
+    "IN_USE_ADDRESSES": 8,
+    "INSTANCES": 24,
+    "CPUS_ALL_REGIONS": 12
+  },
+  "inventory": {
+    "instances": 0,
+    "disks": 0,
+    "addresses": 0,
+    "reservations": 0,
+    "forwardingRules": 0,
+    "snapshots": 0
+  },
+  "queues": 0,
+  "task_service_agent": true
+}

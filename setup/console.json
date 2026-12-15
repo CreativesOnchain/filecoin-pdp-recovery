@@ -1,0 +1,89 @@
+{
+  "scope": "Operator notes from the initial quota and test token checks on 14 December 2026 UTC.",
+  "region": {
+    "name": "us-central1",
+    "quotas": [
+      {
+        "metric": "CPUS",
+        "limit": 200,
+        "usage": 0
+      },
+      {
+        "metric": "DISKS_TOTAL_GB",
+        "limit": 2048,
+        "usage": 0
+      },
+      {
+        "metric": "SSD_TOTAL_GB",
+        "limit": 250,
+        "usage": 0
+      },
+      {
+        "metric": "IN_USE_ADDRESSES",
+        "limit": 8,
+        "usage": 0
+      },
+      {
+        "metric": "INSTANCES",
+        "limit": 24,
+        "usage": 0
+      }
+    ]
+  },
+  "global": {
+    "quotas": [
+      {
+        "metric": "CPUS_ALL_REGIONS",
+        "limit": 12,
+        "usage": 0
+      }
+    ]
+  },
+  "checks": [
+    {
+      "check": "Project",
+      "outcome": "Linked",
+      "detail": "The lab project was linked to an active billing account."
+    },
+    {
+      "check": "Service enablement",
+      "outcome": "Enabled",
+      "detail": "Compute Engine API and Cloud Tasks API both showed Enabled."
+    },
+    {
+      "check": "Quotas",
+      "outcome": "Sufficient at inspection",
+      "detail": "Transcribed six quotas and usage. This does not reserve zonal capacity."
+    },
+    {
+      "check": "Resources",
+      "outcome": "No billable lab resources created",
+      "detail": "No lab instances, disks or external addresses had been allocated at this checkpoint."
+    },
+    {
+      "check": "Plumbline tFIL",
+      "outcome": "Confirmed",
+      "detail": "One standard 5000 tFIL drip to the client. Two client transfers of 12 tFIL each. See receipts.json."
+    },
+    {
+      "check": "Plumbline USDFC",
+      "outcome": "Failed",
+      "detail": "The faucet reported insufficient tokens. No transaction hash was returned."
+    },
+    {
+      "check": "ChainSafe USDFC",
+      "outcome": "TLS failed",
+      "detail": "Certificate verification failed for the claim endpoint. No transfer was confirmed."
+    },
+    {
+      "check": "Initial receipt collection",
+      "outcome": "Rejected",
+      "detail": "Transfers reached latest state before finality. The verifier refused the early capture. A new capture succeeded once all three transfers were finalized."
+    },
+    {
+      "check": "Owned drill",
+      "outcome": "INCONCLUSIVE",
+      "detail": "The recovery tests had not started at this checkpoint."
+    }
+  ]
+}

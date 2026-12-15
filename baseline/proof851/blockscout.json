@@ -1,0 +1,59 @@
+{
+  "description": "Decoded data returned by Blockscout read_contract, one row per distinct successful query. Responses omit service notices. These are historical state observations, not proofs of inclusion.",
+  "captured_utc_date": "2026-12-14",
+  "chain_id": 314,
+  "contract": "0xBADd0B92C1c71d02E7d520f64c0876538fa2557F",
+  "data_set": 851,
+  "calls": [
+    {
+      "block": 6597247,
+      "method": "getDataSetLastProvenEpoch",
+      "data": {
+        "result": 6565538
+      }
+    },
+    {
+      "block": 6611647,
+      "method": "getDataSetLastProvenEpoch",
+      "data": {
+        "result": 6565538
+      }
+    },
+    {
+      "block": 6611647,
+      "method": "dataSetLive",
+      "data": {
+        "result": true
+      }
+    },
+    {
+      "block": 6611696,
+      "method": "getNextChallengeEpoch",
+      "data": {
+        "result": 6614494
+      }
+    },
+    {
+      "block": 6614497,
+      "method": "getDataSetLastProvenEpoch",
+      "data": {
+        "result": 6565538
+      }
+    },
+    {
+      "block": 6614498,
+      "method": "getDataSetLastProvenEpoch",
+      "data": {
+        "result": 6614498
+      }
+    }
+  ],
+  "unavailable": [
+    {
+      "block": 6565538,
+      "method": "getDataSetLastProvenEpoch",
+      "code": -32602,
+      "message": "requested block is outside available upstream range"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+ "url": "https://filecoin-calibration.drpc.org",
+ "start": "2026-12-14T19:06:32.703074+00:00",
+ "error": "RPC batch failed (HTTPError) for eth_chainId",
+ "observed": "2026-12-14T19:06:40.632089+00:00",
+ "rpc": []
+}

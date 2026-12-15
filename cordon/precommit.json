@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-15T08:46:20Z",
+  "question": "Can an exact direct HTTPS read succeed during a fully missed target proof window under an upstream scheduler pause?",
+  "target": 62863,
+  "control": 62864,
+  "opens": 4333465,
+  "deadline": 4333485,
+  "control_deadline": 4333486,
+  "criteria": [
+    "same owned target and control as the completed restart trial",
+    "previous accepted proof on each dataset",
+    "only target unschedulable with no assigned tasks during the window",
+    "byte-verified reads of both original files inside the target window",
+    "finalized target miss and healthy control proof",
+    "scheduler demonstrably restored"
+  ],
+  "scope": "HTTP during a proving pause only. No second recovery claim."
+}

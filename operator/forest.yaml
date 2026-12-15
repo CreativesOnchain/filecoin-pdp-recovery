@@ -1,0 +1,22 @@
+# Apply last. Keep RPC and token volumes private.
+services:
+  # The stock Skiff config delegates TLS. Only the local reverse proxy may use port 8080.
+  # Docker Compose 2.24.4 or newer is needed for the full port replacement.
+  skiff:
+    ports: !override
+      - "127.0.0.1:4701:4701"
+      - "127.0.0.1:8080:80"
+  forest:
+    command:
+      - --chain=calibnet
+      - --auto-download-snapshot
+      - --rpc-address=0.0.0.0:2345
+      - --healthcheck-address=0.0.0.0:2346
+      - --save-token=/forest-token/token
+      - --encrypt-keystore
+      - "false"
+      - --p2p-listen-address=/ip4/0.0.0.0/tcp/1347
+      - --p2p-listen-address=/ip4/0.0.0.0/udp/1347/quic-v1
+    ports:
+      - "1347:1347/tcp"
+      - "1347:1347/udp"

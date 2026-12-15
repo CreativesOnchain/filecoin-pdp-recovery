@@ -1,0 +1,292 @@
+{
+  "transfers": [
+    {
+      "role": "client",
+      "block": 4331592,
+      "block_hash": "0xaa4af8f0bc1789b784c8a30697010d0dc28e81796911a9ad5e1971c048a89764",
+      "timestamp_utc": "2026-12-14T18:49:00+00:00",
+      "tx_hash": "0xb6e8d97072cd815e5a4e2e539dbe902a1efcd4526d77f36f6e9f34273232e62e",
+      "sender": "0x1ab747560defa40d27627aa507c6bd3680c28c6b",
+      "recipient": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+      "tfil": 5000,
+      "gas_used": 4933754
+    },
+    {
+      "role": "target",
+      "block": 4331604,
+      "block_hash": "0x990cf4a29174ce21e893d9d3882351711a7c58db4e3d91175f80d9509f0a299a",
+      "timestamp_utc": "2026-12-14T18:55:00+00:00",
+      "tx_hash": "0x321f525559a21c9bad8225366fb974294e30d61abcb3bb7fc7e626aacb57a6c3",
+      "sender": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+      "recipient": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+      "tfil": 12,
+      "gas_used": 4929854
+    },
+    {
+      "role": "control",
+      "block": 4331606,
+      "block_hash": "0xb195617d3273271111fb06e4f196035eee7170fbc066049925526668249b026a",
+      "timestamp_utc": "2026-12-14T18:56:00+00:00",
+      "tx_hash": "0x82f0d966259cff9660c05ea3b10a0a0611fc06ea4c067b7bc29a2c0972966fb1",
+      "sender": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+      "recipient": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+      "tfil": 12,
+      "gas_used": 4929854
+    }
+  ],
+  "settings": {
+    "chain": 314159,
+    "height": 4331606,
+    "block_hash": "0xb195617d3273271111fb06e4f196035eee7170fbc066049925526668249b026a",
+    "timestamp": 1797274560,
+    "period": 240,
+    "window": 20,
+    "challenges": 5,
+    "challenge_finality": 10,
+    "registration_attoFIL": 5000000000000000000,
+    "cleanup_attoFIL": 100000000000000000,
+    "token": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0",
+    "monthly_base": 120000000000000000,
+    "create": 25000000000000000,
+    "add_one": 11000000000000000,
+    "reserve": 500000000000000000,
+    "lockup_epochs": 86400
+  },
+  "balances": [
+    {
+      "role": "target",
+      "address": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+      "t4": "t410fscbfimvvocanzqxnnpwa576zoc4hymxfwdxnn7q",
+      "tfil_atto": "12000000000000000000",
+      "test_usdfc_base": "0",
+      "required_tfil": 12,
+      "required_test_usdfc": 0,
+      "ready": true
+    },
+    {
+      "role": "control",
+      "address": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+      "t4": "t410fe4bpsvknx6jh2a3vf4xhgtynic5iimjr5eofq6y",
+      "tfil_atto": "12000000000000000000",
+      "test_usdfc_base": "0",
+      "required_tfil": 12,
+      "required_test_usdfc": 0,
+      "ready": true
+    },
+    {
+      "role": "client",
+      "address": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+      "t4": "t410fkpvdbyecnvv5dperyp5smpgt4zvl6a3sdr2ryay",
+      "tfil_atto": "4975999995267838797590",
+      "test_usdfc_base": "0",
+      "required_tfil": 2,
+      "required_test_usdfc": 5,
+      "ready": false
+    }
+  ],
+  "ready": false,
+  "pre_funding": {
+    "observed_utc": "2026-12-14T18:41:12.840595+00:00",
+    "settings": {
+      "chain": 314159,
+      "height": 4331517,
+      "block_hash": "0xc22380851684766cabe6301680db49494bf9d41458985a2b100006f115f0e570",
+      "timestamp": 1797271890,
+      "period": 240,
+      "window": 20,
+      "challenges": 5,
+      "challenge_finality": 10,
+      "registration_attoFIL": 5000000000000000000,
+      "cleanup_attoFIL": 100000000000000000,
+      "token": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0",
+      "monthly_base": 120000000000000000,
+      "create": 25000000000000000,
+      "add_one": 11000000000000000,
+      "reserve": 500000000000000000,
+      "lockup_epochs": 86400
+    },
+    "balances": [
+      {
+        "role": "target",
+        "address": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+        "t4": "t410fscbfimvvocanzqxnnpwa576zoc4hymxfwdxnn7q",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0",
+        "required_tfil": 12,
+        "required_test_usdfc": 0,
+        "ready": false
+      },
+      {
+        "role": "control",
+        "address": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+        "t4": "t410fe4bpsvknx6jh2a3vf4xhgtynic5iimjr5eofq6y",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0",
+        "required_tfil": 12,
+        "required_test_usdfc": 0,
+        "ready": false
+      },
+      {
+        "role": "client",
+        "address": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+        "t4": "t410fkpvdbyecnvv5dperyp5smpgt4zvl6a3sdr2ryay",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0",
+        "required_tfil": 2,
+        "required_test_usdfc": 5,
+        "ready": false
+      }
+    ],
+    "ready": false
+  },
+  "observed_utc": "2026-12-14T18:58:49.770586+00:00",
+  "regressed_observation": {
+    "observed": "2026-12-14T19:06:01.430636+00:00",
+    "status": "INCONCLUSIVE",
+    "settings": {
+      "chain": 314159,
+      "height": 4331558,
+      "block_hash": "0xe55bfcdcc4b1643a42096b9e27670194437edbd1e454d2819044b65f9c86b4cd",
+      "timestamp": 1797273120,
+      "period": 240,
+      "window": 20,
+      "challenges": 5,
+      "challenge_finality": 10,
+      "registration_attoFIL": 5000000000000000000,
+      "cleanup_attoFIL": 100000000000000000,
+      "token": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0",
+      "monthly_base": 120000000000000000,
+      "create": 25000000000000000,
+      "add_one": 11000000000000000,
+      "reserve": 500000000000000000,
+      "lockup_epochs": 86400
+    },
+    "balances": [
+      {
+        "role": "target",
+        "address": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+        "t4": "t410fscbfimvvocanzqxnnpwa576zoc4hymxfwdxnn7q",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0",
+        "required_tfil": 12,
+        "required_test_usdfc": 0,
+        "ready": false
+      },
+      {
+        "role": "control",
+        "address": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+        "t4": "t410fe4bpsvknx6jh2a3vf4xhgtynic5iimjr5eofq6y",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0",
+        "required_tfil": 12,
+        "required_test_usdfc": 0,
+        "ready": false
+      },
+      {
+        "role": "client",
+        "address": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+        "t4": "t410fkpvdbyecnvv5dperyp5smpgt4zvl6a3sdr2ryay",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0",
+        "required_tfil": 2,
+        "required_test_usdfc": 5,
+        "ready": false
+      }
+    ],
+    "ready": false
+  },
+  "endpoint_comparison": [
+    {
+      "source": "glif",
+      "observed": "2026-12-14T19:06:35.142959+00:00",
+      "latest": 4331626,
+      "latest_hash": "0xf384d24f96c90ffc7277d7036cdeab9f0cacb8fa32377f629cea6913c7ae168a",
+      "finalized": 4331560,
+      "lag_epochs": 66,
+      "freshness": "FINALIZED_HEIGHT_REGRESSION",
+      "anchor_hash": "0xb195617d3273271111fb06e4f196035eee7170fbc066049925526668249b026a"
+    },
+    {
+      "source": "chainlove",
+      "observed": "2026-12-14T19:06:42.212460+00:00",
+      "latest": 4331626,
+      "latest_hash": "0xf384d24f96c90ffc7277d7036cdeab9f0cacb8fa32377f629cea6913c7ae168a",
+      "finalized": 4331622,
+      "lag_epochs": 4,
+      "freshness": "CURRENT",
+      "anchor_hash": "0xb195617d3273271111fb06e4f196035eee7170fbc066049925526668249b026a"
+    }
+  ],
+  "finalized_difference_epochs": 62,
+  "recheck": {
+    "observed_utc": "2026-12-14T19:08:42.331268+00:00",
+    "settings": {
+      "chain": 314159,
+      "height": 4331626,
+      "block_hash": "0xf384d24f96c90ffc7277d7036cdeab9f0cacb8fa32377f629cea6913c7ae168a",
+      "timestamp": 1797275160,
+      "period": 240,
+      "window": 20,
+      "challenges": 5,
+      "challenge_finality": 10,
+      "registration_attoFIL": 5000000000000000000,
+      "cleanup_attoFIL": 100000000000000000,
+      "token": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0",
+      "monthly_base": 120000000000000000,
+      "create": 25000000000000000,
+      "add_one": 11000000000000000,
+      "reserve": 500000000000000000,
+      "lockup_epochs": 86400
+    },
+    "balances": [
+      {
+        "role": "target",
+        "address": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+        "t4": "t410fscbfimvvocanzqxnnpwa576zoc4hymxfwdxnn7q",
+        "tfil_atto": "12000000000000000000",
+        "test_usdfc_base": "0",
+        "required_tfil": 12,
+        "required_test_usdfc": 0,
+        "ready": true
+      },
+      {
+        "role": "control",
+        "address": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+        "t4": "t410fe4bpsvknx6jh2a3vf4xhgtynic5iimjr5eofq6y",
+        "tfil_atto": "12000000000000000000",
+        "test_usdfc_base": "0",
+        "required_tfil": 12,
+        "required_test_usdfc": 0,
+        "ready": true
+      },
+      {
+        "role": "client",
+        "address": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+        "t4": "t410fkpvdbyecnvv5dperyp5smpgt4zvl6a3sdr2ryay",
+        "tfil_atto": "4975999995267838797590",
+        "test_usdfc_base": "0",
+        "required_tfil": 2,
+        "required_test_usdfc": 5,
+        "ready": false
+      }
+    ],
+    "ready": false
+  },
+  "unavailable_endpoint": {
+    "url": "https://filecoin-calibration.drpc.org",
+    "start": "2026-12-14T19:06:32.703074+00:00",
+    "error": "RPC batch failed (HTTPError) for eth_chainId",
+    "observed": "2026-12-14T19:06:40.632089+00:00",
+    "rpc": []
+  },
+  "available_quota_operator_record": {
+    "CPUS": 200,
+    "DISKS_TOTAL_GB": 2048,
+    "SSD_TOTAL_GB": 250,
+    "IN_USE_ADDRESSES": 8,
+    "INSTANCES": 24,
+    "CPUS_ALL_REGIONS": 12
+  },
+  "funding_gate": "FAIL",
+  "owned_recovery": "INCONCLUSIVE"
+}

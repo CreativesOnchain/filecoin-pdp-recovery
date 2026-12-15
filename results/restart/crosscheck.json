@@ -1,0 +1,10 @@
+{
+  "finalized_at_recheck": 4333276,
+  "first": "chainlove",
+  "matching_review": true,
+  "scope": "Fixed-height chain observations. Both reviews use the original local HTTP, journal and timed alert.",
+  "second": "glif",
+  "start": 4332288,
+  "stop": 4333254,
+  "verdict": "PASS"
+}

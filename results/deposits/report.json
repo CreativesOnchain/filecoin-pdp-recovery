@@ -1,0 +1,131 @@
+{
+  "funding_gate": "PASS",
+  "owned_recovery": "INCONCLUSIVE",
+  "observations": [
+    {
+      "utc": "2026-12-14T20:29:14.911623+00:00",
+      "source": "chainlove",
+      "latest": 4331791,
+      "finalized": 4331736,
+      "latest_units": "30000000000000000000",
+      "finalized_units": "0",
+      "freshness": "STALE_FINALIZED_HEAD",
+      "funding_gate": "INCONCLUSIVE"
+    },
+    {
+      "utc": "2026-12-14T20:29:15.067469+00:00",
+      "source": "glif",
+      "latest": 4331791,
+      "finalized": 4331736,
+      "latest_units": "30000000000000000000",
+      "finalized_units": "0",
+      "freshness": "STALE_FINALIZED_HEAD",
+      "funding_gate": "INCONCLUSIVE"
+    },
+    {
+      "utc": "2026-12-14T20:30:51.894526+00:00",
+      "source": "chainlove",
+      "latest": 4331794,
+      "finalized": 4331790,
+      "latest_units": "30000000000000000000",
+      "finalized_units": "30000000000000000000",
+      "freshness": "CURRENT",
+      "funding_gate": "PASS"
+    },
+    {
+      "utc": "2026-12-14T20:30:52.130529+00:00",
+      "source": "glif",
+      "latest": 4331794,
+      "finalized": 4331790,
+      "latest_units": "30000000000000000000",
+      "finalized_units": "30000000000000000000",
+      "freshness": "CURRENT",
+      "funding_gate": "PASS"
+    }
+  ],
+  "transfers": [
+    {
+      "epoch": 4331787,
+      "tx": "0x6efd50d8b1ed4c2acfd4e0857b998bf39b6968bcde59405082843c8b2400e597",
+      "block_hash": "0xf7918d44b04df4f58d5674611781cebf61f72ac72f28e05c834704b1f9019d4d",
+      "log_index": 42,
+      "utc": "2026-12-14T20:26:30+00:00",
+      "sender": "0x72ad7c4d27fc9c2bdf8fde34ddd9bcbe34648af3",
+      "recipient": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+      "units": "15000000000000000000"
+    },
+    {
+      "epoch": 4331790,
+      "tx": "0xf6c053c8a9b195ceb3e5a2967b6b8f5c6056ccca2d5b62e16eedf69fbece52ef",
+      "block_hash": "0x007ab56e14d25c7bc07f0ff37930c0a6bd11926fb8e177fd139ea0a16cb08428",
+      "log_index": 23,
+      "utc": "2026-12-14T20:28:00+00:00",
+      "sender": "0x72ad7c4d27fc9c2bdf8fde34ddd9bcbe34648af3",
+      "recipient": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+      "units": "15000000000000000000"
+    }
+  ],
+  "selected": {
+    "utc": "2026-12-14T20:30:51.894526+00:00",
+    "source": "chainlove",
+    "latest": 4331794,
+    "finalized": 4331790,
+    "latest_units": "30000000000000000000",
+    "finalized_units": "30000000000000000000",
+    "freshness": "CURRENT",
+    "funding_gate": "PASS"
+  },
+  "funds": {
+    "settings": {
+      "chain": 314159,
+      "height": 4331790,
+      "block_hash": "0x007ab56e14d25c7bc07f0ff37930c0a6bd11926fb8e177fd139ea0a16cb08428",
+      "timestamp": 1797280080,
+      "period": 240,
+      "window": 20,
+      "challenges": 5,
+      "challenge_finality": 10,
+      "registration_attoFIL": 5000000000000000000,
+      "cleanup_attoFIL": 100000000000000000,
+      "token": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0",
+      "monthly_base": 120000000000000000,
+      "create": 25000000000000000,
+      "add_one": 11000000000000000,
+      "reserve": 500000000000000000,
+      "lockup_epochs": 86400
+    },
+    "balances": [
+      {
+        "role": "target",
+        "address": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+        "t4": "t410fscbfimvvocanzqxnnpwa576zoc4hymxfwdxnn7q",
+        "tfil_atto": "12000000000000000000",
+        "test_usdfc_base": "0",
+        "required_tfil": 12,
+        "required_test_usdfc": 0,
+        "ready": true
+      },
+      {
+        "role": "control",
+        "address": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+        "t4": "t410fe4bpsvknx6jh2a3vf4xhgtynic5iimjr5eofq6y",
+        "tfil_atto": "12000000000000000000",
+        "test_usdfc_base": "0",
+        "required_tfil": 12,
+        "required_test_usdfc": 0,
+        "ready": true
+      },
+      {
+        "role": "client",
+        "address": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+        "t4": "t410fkpvdbyecnvv5dperyp5smpgt4zvl6a3sdr2ryay",
+        "tfil_atto": "4975999995267838797590",
+        "test_usdfc_base": "30000000000000000000",
+        "required_tfil": 2,
+        "required_test_usdfc": 5,
+        "ready": true
+      }
+    ],
+    "ready": true
+  }
+}

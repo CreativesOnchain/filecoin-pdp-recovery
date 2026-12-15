@@ -1,0 +1,10 @@
+check,outcome,detail
+Project,Linked,The lab project was linked to an active billing account.
+Service enablement,Enabled,Compute Engine API and Cloud Tasks API both showed Enabled.
+Quotas,Sufficient at inspection,Transcribed six quotas and usage. This does not reserve zonal capacity.
+Resources,No billable lab resources created,"No lab instances, disks or external addresses had been allocated at this checkpoint."
+Plumbline tFIL,Confirmed,One standard 5000 tFIL drip to the client. Two client transfers of 12 tFIL each. See receipts.json.
+Plumbline USDFC,Failed,The faucet reported insufficient tokens. No transaction hash was returned.
+ChainSafe USDFC,TLS failed,Certificate verification failed for the claim endpoint. No transfer was confirmed.
+Initial receipt collection,Rejected,Transfers reached latest state before finality. The verifier refused the early capture. A new capture succeeded once all three transfers were finalized.
+Owned drill,INCONCLUSIVE,The recovery tests had not started at this checkpoint.

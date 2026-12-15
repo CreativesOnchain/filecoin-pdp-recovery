@@ -1,0 +1,669 @@
+{
+  "chain": 314159,
+  "detection": {
+    "dataset": 62863,
+    "deadline": 4333005,
+    "finalized": 4333008,
+    "observed_unix": 1797316786,
+    "opens": 4332985,
+    "period": 2,
+    "rail": 71255,
+    "seconds_after_deadline": 256,
+    "status": "OVERDUE"
+  },
+  "failures": [],
+  "first_recovered": {
+    "block_hash": "0x6cef5c6328e70bea536869c8922199d661a68a8031e79c3ad8682f0c3d051d50",
+    "challenges": 5,
+    "dataset": 62863,
+    "epoch": 4333228,
+    "kind": "proof",
+    "log_index": 1,
+    "rail": 71255,
+    "timestamp": 1797323220,
+    "tx": "0xc2b45d9463d3059b14c08633647e30ee5a17bac905b556765bb8a7a418241629",
+    "tx_index": 0
+  },
+  "http": {
+    "after": {
+      "control": {
+        "elapsed_ms": 13000,
+        "match": true,
+        "origin": "https://34.45.200.201",
+        "path": "/public/bafkzcibeqcad6ehkbo7fu23vhq4gluwldkeecorjuxtfeoevqduzmvz433ualfkqa4",
+        "role": "control",
+        "sha256": "99d36469e1c021a84f9eac90e2d3ec7e8f60c9689c25f0fa5562cc0092a538a0",
+        "size": 1048576,
+        "status": 200,
+        "unix": 1797323871
+      },
+      "target": {
+        "elapsed_ms": 10625,
+        "match": true,
+        "origin": "https://136.111.227.187",
+        "path": "/public/bafkzcibeqcad6eegj7v63fbkilcxcapqsordvsw5j7wd6yjufw72jxhrwuc7p262ba",
+        "role": "target",
+        "sha256": "78d7d41b83f999bf95cb4b051a9d9bc08a8e946ef690af8b7a592ba5cf9d1838",
+        "size": 1048576,
+        "status": 200,
+        "unix": 1797323861
+      }
+    },
+    "before": {
+      "control": {
+        "elapsed_ms": 12016,
+        "match": true,
+        "origin": "https://34.45.200.201",
+        "path": "/public/bafkzcibeqcad6ehkbo7fu23vhq4gluwldkeecorjuxtfeoevqduzmvz433ualfkqa4",
+        "role": "control",
+        "sha256": "99d36469e1c021a84f9eac90e2d3ec7e8f60c9689c25f0fa5562cc0092a538a0",
+        "size": 1048576,
+        "status": 200,
+        "unix": 1797309083
+      },
+      "target": {
+        "elapsed_ms": 10922,
+        "match": true,
+        "origin": "https://136.111.227.187",
+        "path": "/public/bafkzcibeqcad6eegj7v63fbkilcxcapqsordvsw5j7wd6yjufw72jxhrwuc7p262ba",
+        "role": "target",
+        "sha256": "78d7d41b83f999bf95cb4b051a9d9bc08a8e946ef690af8b7a592ba5cf9d1838",
+        "size": 1048576,
+        "status": 200,
+        "unix": 1797309072
+      }
+    },
+    "during": {
+      "control": {
+        "elapsed_ms": 11250,
+        "match": true,
+        "origin": "https://34.45.200.201",
+        "path": "/public/bafkzcibeqcad6ehkbo7fu23vhq4gluwldkeecorjuxtfeoevqduzmvz433ualfkqa4",
+        "role": "control",
+        "sha256": "99d36469e1c021a84f9eac90e2d3ec7e8f60c9689c25f0fa5562cc0092a538a0",
+        "size": 1048576,
+        "status": 200,
+        "unix": 1797309275
+      },
+      "target": {
+        "elapsed_ms": 219,
+        "match": null,
+        "origin": "https://136.111.227.187",
+        "path": "/public/bafkzcibeqcad6eegj7v63fbkilcxcapqsordvsw5j7wd6yjufw72jxhrwuc7p262ba",
+        "role": "target",
+        "sha256": null,
+        "size": null,
+        "status": 502,
+        "unix": 1797309275
+      }
+    }
+  },
+  "intervention": "NONE_REPORTED",
+  "journal": [
+    {
+      "action": "stop",
+      "epoch": 4332762,
+      "unix": 1797309242
+    },
+    {
+      "action": "restart",
+      "epoch": 4333013,
+      "unix": 1797316787
+    },
+    {
+      "action": "attest_complete",
+      "epoch": 4333251,
+      "unix": 1797323930
+    }
+  ],
+  "length": 240,
+  "limitations": [],
+  "minimum_challenges": 5,
+  "missed_during_stop": 1,
+  "mode": "restart",
+  "pair": {
+    "control": {
+      "chain": 314159,
+      "cid": "bafkzcibeqcad6ehkbo7fu23vhq4gluwldkeecorjuxtfeoevqduzmvz433ualfkqa4",
+      "creation": "0xaa876dd16343f8f1fc93747f1f1688b8469dce5a6672cd53e33d835a8f249600",
+      "dataset": 62864,
+      "origin": "https://34.45.200.201",
+      "payer": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+      "piece": 0,
+      "provider": 78,
+      "role": "control",
+      "sha256": "99d36469e1c021a84f9eac90e2d3ec7e8f60c9689c25f0fa5562cc0092a538a0",
+      "size": 1048576
+    },
+    "target": {
+      "chain": 314159,
+      "cid": "bafkzcibeqcad6eegj7v63fbkilcxcapqsordvsw5j7wd6yjufw72jxhrwuc7p262ba",
+      "creation": "0xfb7bdc1084fe4bd27d3c0a0e5f2cbdc116ad2d22461a31ffc502e97c84ce3128",
+      "dataset": 62863,
+      "origin": "https://136.111.227.187",
+      "payer": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+      "piece": 0,
+      "provider": 77,
+      "role": "target",
+      "sha256": "78d7d41b83f999bf95cb4b051a9d9bc08a8e946ef690af8b7a592ba5cf9d1838",
+      "size": 1048576
+    }
+  },
+  "planned_stop_seconds": 7545,
+  "recovery_limit": 4333485,
+  "seconds_from_restart": 6433,
+  "sets": [
+    {
+      "current": {
+        "activation": 4332285,
+        "active": true,
+        "creation_worker": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+        "dataset": 62863,
+        "epoch": 4333254,
+        "payee": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+        "payer": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+        "provider": 77,
+        "rail": 71255,
+        "registered_payee": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+        "worker": "0x90825432b57080dcc2ed6bec0effd970b87c32e5"
+      },
+      "dataset": 62863,
+      "first_after_retarget": null,
+      "initial": {
+        "activation": 4332285,
+        "active": true,
+        "creation_worker": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+        "dataset": 62863,
+        "epoch": 4332288,
+        "payee": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+        "payer": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+        "provider": 77,
+        "rail": 71255,
+        "registered_payee": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+        "worker": "0x90825432b57080dcc2ed6bec0effd970b87c32e5"
+      },
+      "missed": 1,
+      "missing": 0,
+      "moves": [],
+      "periods": [
+        {
+          "accepted": 4332517,
+          "after": 4332285,
+          "dataset": 62863,
+          "deadline": 4332525,
+          "period": 0,
+          "proof": "SUCCESS",
+          "segments": [
+            {
+              "after": 4332287,
+              "cursor_covers": true,
+              "rail": 71255,
+              "status": "COVERED",
+              "through": 4332525
+            }
+          ],
+          "service": "PROVEN",
+          "tx": "0x2c83cd7730634cce947c55aadc85132c262e5f36e28eaf526edcdf09bd12f5b9",
+          "window": 4332505
+        },
+        {
+          "accepted": 4332748,
+          "after": 4332525,
+          "dataset": 62863,
+          "deadline": 4332765,
+          "period": 1,
+          "proof": "SUCCESS",
+          "segments": [
+            {
+              "after": 4332525,
+              "cursor_covers": true,
+              "rail": 71255,
+              "status": "COVERED",
+              "through": 4332765
+            }
+          ],
+          "service": "PROVEN",
+          "tx": "0xff66576e19ea940a74bce35dc1c39968a57e1b37e73926e5d8afeecb0ec65b82",
+          "window": 4332745
+        },
+        {
+          "accepted": null,
+          "after": 4332765,
+          "dataset": 62863,
+          "deadline": 4333005,
+          "period": 2,
+          "proof": "OVERDUE",
+          "segments": [
+            {
+              "after": 4332765,
+              "cursor_covers": true,
+              "rail": 71255,
+              "status": "COVERED",
+              "through": 4333005
+            }
+          ],
+          "service": "FAULTED",
+          "tx": null,
+          "window": 4332985
+        },
+        {
+          "accepted": 4333228,
+          "after": 4333005,
+          "dataset": 62863,
+          "deadline": 4333245,
+          "period": 3,
+          "proof": "SUCCESS",
+          "segments": [
+            {
+              "after": 4333005,
+              "cursor_covers": true,
+              "rail": 71255,
+              "status": "COVERED",
+              "through": 4333245
+            }
+          ],
+          "service": "PROVEN",
+          "tx": "0xc2b45d9463d3059b14c08633647e30ee5a17bac905b556765bb8a7a418241629",
+          "window": 4333225
+        },
+        {
+          "accepted": null,
+          "after": 4333245,
+          "dataset": 62863,
+          "deadline": 4333485,
+          "period": 4,
+          "proof": "PENDING",
+          "segments": [
+            {
+              "after": 4333245,
+              "cursor_covers": false,
+              "rail": 71255,
+              "status": "OUTSTANDING",
+              "through": 4333254
+            }
+          ],
+          "service": "PENDING",
+          "tx": null,
+          "window": 4333465
+        }
+      ],
+      "proofs": [
+        {
+          "block_hash": "0x335101dae9c92141c9b9ea4c5cc741bc508bcd07ed04829cb169e6f398f8ab06",
+          "challenges": 5,
+          "dataset": 62863,
+          "epoch": 4332517,
+          "kind": "proof",
+          "log_index": 7,
+          "rail": 71255,
+          "timestamp": 1797301890,
+          "tx": "0x2c83cd7730634cce947c55aadc85132c262e5f36e28eaf526edcdf09bd12f5b9",
+          "tx_index": 1
+        },
+        {
+          "block_hash": "0xefc9e7b0538607cbd66762f3761393427c159e859ff64e95c2f2bc6ac88fc1fa",
+          "challenges": 5,
+          "dataset": 62863,
+          "epoch": 4332748,
+          "kind": "proof",
+          "log_index": 43,
+          "rail": 71255,
+          "timestamp": 1797308820,
+          "tx": "0xff66576e19ea940a74bce35dc1c39968a57e1b37e73926e5d8afeecb0ec65b82",
+          "tx_index": 26
+        },
+        {
+          "block_hash": "0x6cef5c6328e70bea536869c8922199d661a68a8031e79c3ad8682f0c3d051d50",
+          "challenges": 5,
+          "dataset": 62863,
+          "epoch": 4333228,
+          "kind": "proof",
+          "log_index": 1,
+          "rail": 71255,
+          "timestamp": 1797323220,
+          "tx": "0xc2b45d9463d3059b14c08633647e30ee5a17bac905b556765bb8a7a418241629",
+          "tx_index": 0
+        }
+      ],
+      "rails": [
+        {
+          "after": 4332287,
+          "cursor_reconciled": true,
+          "final": {
+            "end": 0,
+            "epoch": 4333254,
+            "maps_to": 62863,
+            "payee": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+            "rail": 71255,
+            "rate": "1388916484447",
+            "settled_through": 4333245,
+            "token": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0"
+          },
+          "initial": {
+            "end": 0,
+            "epoch": 4332288,
+            "maps_to": 62863,
+            "payee": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+            "rail": 71255,
+            "rate": "1388916484447",
+            "settled_through": 4332282,
+            "token": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0"
+          },
+          "rail": 71255,
+          "settlement_events": [
+            {
+              "block_hash": "0xa7b50ae68c37038425571381edd65061824d0f5a98844c2b49e73bc76886419e",
+              "commission": "0",
+              "epoch": 4333024,
+              "gross": "666679912534560",
+              "kind": "settlement",
+              "log_index": 26,
+              "net": "663346512971887",
+              "network_fee": "3333399562673",
+              "rail": 71255,
+              "through": 4332765,
+              "timestamp": 1797317100,
+              "tx": "0x23546a939203f06befee79ed94fca597524234f2b5f80b21bbbb6fb39b104c91",
+              "tx_index": 17
+            },
+            {
+              "block_hash": "0x920b8bd511c7940334dd943eecb9e0a650920452477bd028fed2219f593b1f42",
+              "commission": "0",
+              "epoch": 4333030,
+              "gross": "0",
+              "kind": "settlement",
+              "log_index": 32,
+              "net": "0",
+              "network_fee": "0",
+              "rail": 71255,
+              "through": 4333005,
+              "timestamp": 1797317280,
+              "tx": "0xebb872c925a67ed4b2f13098dc3d887413545828f98728346253a839736a6825",
+              "tx_index": 21
+            },
+            {
+              "block_hash": "0xca116306acf4ccac4bba7f71802b3b00f0c7fc59b21c28d69238dc6d02f5d80a",
+              "commission": "0",
+              "epoch": 4333251,
+              "gross": "333339956267280",
+              "kind": "settlement",
+              "log_index": 25,
+              "net": "331673256485943",
+              "network_fee": "1666699781337",
+              "rail": 71255,
+              "through": 4333245,
+              "timestamp": 1797323910,
+              "tx": "0x5a8ccc8f579c3f1199458b8b6f7f33872affffd3795731696d9df35c845129b9",
+              "tx_index": 16
+            }
+          ],
+          "through": 4333254
+        }
+      ]
+    },
+    {
+      "current": {
+        "activation": 4332286,
+        "active": true,
+        "creation_worker": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+        "dataset": 62864,
+        "epoch": 4333254,
+        "payee": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+        "payer": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+        "provider": 78,
+        "rail": 71256,
+        "registered_payee": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+        "worker": "0x2702f9554dbf927d03752f2e734f0d40ba843131"
+      },
+      "dataset": 62864,
+      "first_after_retarget": null,
+      "initial": {
+        "activation": 4332286,
+        "active": true,
+        "creation_worker": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+        "dataset": 62864,
+        "epoch": 4332288,
+        "payee": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+        "payer": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+        "provider": 78,
+        "rail": 71256,
+        "registered_payee": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+        "worker": "0x2702f9554dbf927d03752f2e734f0d40ba843131"
+      },
+      "missed": 0,
+      "missing": 0,
+      "moves": [],
+      "periods": [
+        {
+          "accepted": 4332518,
+          "after": 4332286,
+          "dataset": 62864,
+          "deadline": 4332526,
+          "period": 0,
+          "proof": "SUCCESS",
+          "segments": [
+            {
+              "after": 4332287,
+              "cursor_covers": true,
+              "rail": 71256,
+              "status": "COVERED",
+              "through": 4332526
+            }
+          ],
+          "service": "PROVEN",
+          "tx": "0xd7f7b9aa86189fc3efee9446057a8301d50994d2db6f2b43a6695394ff1b4909",
+          "window": 4332506
+        },
+        {
+          "accepted": 4332749,
+          "after": 4332526,
+          "dataset": 62864,
+          "deadline": 4332766,
+          "period": 1,
+          "proof": "SUCCESS",
+          "segments": [
+            {
+              "after": 4332526,
+              "cursor_covers": true,
+              "rail": 71256,
+              "status": "COVERED",
+              "through": 4332766
+            }
+          ],
+          "service": "PROVEN",
+          "tx": "0x49865b803e62d7afb6dc9ddb9c9e55ed753dafb87e3c4127f677d2cc6cc4e567",
+          "window": 4332746
+        },
+        {
+          "accepted": 4332989,
+          "after": 4332766,
+          "dataset": 62864,
+          "deadline": 4333006,
+          "period": 2,
+          "proof": "SUCCESS",
+          "segments": [
+            {
+              "after": 4332766,
+              "cursor_covers": true,
+              "rail": 71256,
+              "status": "COVERED",
+              "through": 4333006
+            }
+          ],
+          "service": "PROVEN",
+          "tx": "0x281398ae72885bfc99c6cadd2869edd84cefd9c0955f21b837cbf8a624041002",
+          "window": 4332986
+        },
+        {
+          "accepted": 4333229,
+          "after": 4333006,
+          "dataset": 62864,
+          "deadline": 4333246,
+          "period": 3,
+          "proof": "SUCCESS",
+          "segments": [
+            {
+              "after": 4333006,
+              "cursor_covers": true,
+              "rail": 71256,
+              "status": "COVERED",
+              "through": 4333246
+            }
+          ],
+          "service": "PROVEN",
+          "tx": "0x23ad4191785c199544613b619b0451e16c8354b15f7458d3ecd4f1aa19d9b965",
+          "window": 4333226
+        },
+        {
+          "accepted": null,
+          "after": 4333246,
+          "dataset": 62864,
+          "deadline": 4333486,
+          "period": 4,
+          "proof": "PENDING",
+          "segments": [
+            {
+              "after": 4333246,
+              "cursor_covers": false,
+              "rail": 71256,
+              "status": "OUTSTANDING",
+              "through": 4333254
+            }
+          ],
+          "service": "PENDING",
+          "tx": null,
+          "window": 4333466
+        }
+      ],
+      "proofs": [
+        {
+          "block_hash": "0xc23bc15d03a2a0e289d3e5d66fce347d522a57fa8e102211bdef1262735dcc80",
+          "challenges": 5,
+          "dataset": 62864,
+          "epoch": 4332518,
+          "kind": "proof",
+          "log_index": 3,
+          "rail": 71256,
+          "timestamp": 1797301920,
+          "tx": "0xd7f7b9aa86189fc3efee9446057a8301d50994d2db6f2b43a6695394ff1b4909",
+          "tx_index": 1
+        },
+        {
+          "block_hash": "0x4b37928f442f93ef6694c8e165aa28b4248bcc34c063b92f4d50b2a0b5974b6d",
+          "challenges": 5,
+          "dataset": 62864,
+          "epoch": 4332749,
+          "kind": "proof",
+          "log_index": 13,
+          "rail": 71256,
+          "timestamp": 1797308850,
+          "tx": "0x49865b803e62d7afb6dc9ddb9c9e55ed753dafb87e3c4127f677d2cc6cc4e567",
+          "tx_index": 6
+        },
+        {
+          "block_hash": "0xe655b2ab037d87a806ab9c110902d29e9198d928fc01efd6c45180c1c69e179b",
+          "challenges": 5,
+          "dataset": 62864,
+          "epoch": 4332989,
+          "kind": "proof",
+          "log_index": 1,
+          "rail": 71256,
+          "timestamp": 1797316050,
+          "tx": "0x281398ae72885bfc99c6cadd2869edd84cefd9c0955f21b837cbf8a624041002",
+          "tx_index": 0
+        },
+        {
+          "block_hash": "0x8a37ebf187e68da7164f3d1d13506d4677b97d398adc3a1600a5c62b39bdacf9",
+          "challenges": 5,
+          "dataset": 62864,
+          "epoch": 4333229,
+          "kind": "proof",
+          "log_index": 2,
+          "rail": 71256,
+          "timestamp": 1797323250,
+          "tx": "0x23ad4191785c199544613b619b0451e16c8354b15f7458d3ecd4f1aa19d9b965",
+          "tx_index": 1
+        }
+      ],
+      "rails": [
+        {
+          "after": 4332287,
+          "cursor_reconciled": true,
+          "final": {
+            "end": 0,
+            "epoch": 4333254,
+            "maps_to": 62864,
+            "payee": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+            "rail": 71256,
+            "rate": "1388916484447",
+            "settled_through": 4333246,
+            "token": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0"
+          },
+          "initial": {
+            "end": 0,
+            "epoch": 4332288,
+            "maps_to": 62864,
+            "payee": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+            "rail": 71256,
+            "rate": "1388916484447",
+            "settled_through": 4332284,
+            "token": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0"
+          },
+          "rail": 71256,
+          "settlement_events": [
+            {
+              "block_hash": "0xa51f42587dfcd865232612f852358c9da83080e907140a743acf0f15fe1f1e0e",
+              "commission": "0",
+              "epoch": 4333027,
+              "gross": "666679912534560",
+              "kind": "settlement",
+              "log_index": 1,
+              "net": "663346512971887",
+              "network_fee": "3333399562673",
+              "rail": 71256,
+              "through": 4332766,
+              "timestamp": 1797317190,
+              "tx": "0x6c99b3b364529dcbb021548e9e87e768c908b0af5ad3187aad8e378407337726",
+              "tx_index": 0
+            },
+            {
+              "block_hash": "0xf664b37a2de3f74b721a7094a71dc9e377a58db66eb8f4cae58f88d3065c652a",
+              "commission": "0",
+              "epoch": 4333033,
+              "gross": "333339956267280",
+              "kind": "settlement",
+              "log_index": 4,
+              "net": "331673256485943",
+              "network_fee": "1666699781337",
+              "rail": 71256,
+              "through": 4333006,
+              "timestamp": 1797317370,
+              "tx": "0x4fe9281622360ac7afe4285b232c251e028d0d51e3f7f105094e7379f595f49f",
+              "tx_index": 2
+            },
+            {
+              "block_hash": "0x0fcf7c5871de2906d27beeecec67b8801c6cf309ff067296971d838b024324f4",
+              "commission": "0",
+              "epoch": 4333254,
+              "gross": "333339956267280",
+              "kind": "settlement",
+              "log_index": 3,
+              "net": "331673256485943",
+              "network_fee": "1666699781337",
+              "rail": 71256,
+              "through": 4333246,
+              "timestamp": 1797324000,
+              "tx": "0x50bd7c17d7b742d2de8f4c9994420b700014f751dc5aaa539727e80f43644254",
+              "tx_index": 1
+            }
+          ],
+          "through": 4333254
+        }
+      ]
+    }
+  ],
+  "start": 4332288,
+  "stop": 4333254,
+  "verdict": "PASS",
+  "window": 20
+}

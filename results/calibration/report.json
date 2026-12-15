@@ -1,0 +1,235 @@
+{
+  "public_examples": [
+    {
+      "dataset": 62469,
+      "provider": 56,
+      "rail": 70861,
+      "approved_before_end_request": 0,
+      "request": 4326815,
+      "request_tx": "0xedf0ea00814e18fba678da8dce0a087ea3da1deeca2925903ae6a0fefba2b958",
+      "method": "0xd0e3c954",
+      "consent": true,
+      "end": 4326815,
+      "lockup_remaining": 0,
+      "creation": 4326811,
+      "creation_tx": "0x0229d2125c8a486fbe165689c702c941d076fdc29e9116d48b399f78692d986d",
+      "approved_at_creation": 0,
+      "proof": null,
+      "proof_tx": null,
+      "finalized": 4326832,
+      "settlement_tx": "0x2d47f0f9d4120bd18243595d57b6f1ac464c202e26b488d6a81c8d42b0c78cda",
+      "settled_through": 4326815,
+      "net_base_units": "0",
+      "deleted": 4326849,
+      "delete_tx": "0xac2845e19ce46fa3420d57580cc299eefc0f0348d9f45ae64268d1ac5ef0cb17",
+      "cleaned": 4326868,
+      "cleanup_tx": "0x1087de63aeb8f683d335d7a6970159283e5be202f0f7b93d34b8b92f0866c59a",
+      "elapsed_seconds": 1590,
+      "status": "CLEANED"
+    },
+    {
+      "dataset": 12237,
+      "provider": 2,
+      "rail": 65676,
+      "approved_before_end_request": 1,
+      "request": 4327950,
+      "request_tx": "0x08eb494ebee0500e4230206be11e6710c3ae1fb8f50c0a6e260a6a9cf9fc6e24",
+      "method": "0xd0e3c954",
+      "consent": true,
+      "end": 4327950,
+      "lockup_remaining": 0,
+      "creation": null,
+      "creation_tx": null,
+      "approved_at_creation": null,
+      "proof": 4327774,
+      "proof_tx": "0xcbf9f927e37b080b44e3f26bc8543aee2fdd7da0f9f3b50dba8c9416170c1237",
+      "finalized": 4328043,
+      "settlement_tx": "0x8bfa0a4e69f3dd642b53c8c02063c90c1299fbb4334e6fa43315fb4c54be9efc",
+      "settled_through": 4327950,
+      "net_base_units": "11608333333325904",
+      "deleted": 4328064,
+      "delete_tx": "0xa16faead7a636ac010674af47c2a87ac61d0ba75b2e1c38c57d39735cd2d18be",
+      "cleaned": 4328083,
+      "cleanup_tx": "0x5b1f7d3a036da1b1fe753a09c3a48b11ff5c12887d6917e77c161a718756f99f",
+      "elapsed_seconds": 3990,
+      "status": "CLEANED"
+    },
+    {
+      "dataset": 62531,
+      "provider": 23,
+      "rail": 70923,
+      "approved_before_end_request": 0,
+      "request": 4328175,
+      "request_tx": "0x6661a138679a04043debff30f2b202f2fc49d8b7ae8b2a95b3741ab34fb79f1a",
+      "method": "0xb997a71e",
+      "consent": false,
+      "end": 4414575,
+      "lockup_remaining": 86400,
+      "creation": null,
+      "creation_tx": null,
+      "approved_at_creation": null,
+      "proof": 4327943,
+      "proof_tx": "0x5470d36eafdb976b4015b2020a08254ae2b3eac57d0f1532ceaf5009f01d523e",
+      "finalized": null,
+      "settlement_tx": null,
+      "settled_through": null,
+      "net_base_units": null,
+      "deleted": null,
+      "delete_tx": null,
+      "cleaned": null,
+      "cleanup_tx": null,
+      "elapsed_seconds": null,
+      "status": "OPEN"
+    }
+  ],
+  "funding": {
+    "settings": {
+      "chain": 314159,
+      "height": 4329747,
+      "block_hash": "0xc564ddfcd1078b06a1257fda414314f55192918ea86b78d80092640f467bf762",
+      "timestamp": 1797218790,
+      "period": 240,
+      "window": 20,
+      "challenges": 5,
+      "challenge_finality": 10,
+      "registration_attoFIL": 5000000000000000000,
+      "cleanup_attoFIL": 100000000000000000,
+      "token": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0",
+      "monthly_base": 120000000000000000,
+      "create": 25000000000000000,
+      "add_one": 11000000000000000,
+      "reserve": 500000000000000000,
+      "lockup_epochs": 86400
+    },
+    "balances": [
+      {
+        "role": "target",
+        "address": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+        "t4": "t410fscbfimvvocanzqxnnpwa576zoc4hymxfwdxnn7q",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0",
+        "required_tfil": 12,
+        "required_test_usdfc": 0,
+        "ready": false
+      },
+      {
+        "role": "control",
+        "address": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+        "t4": "t410fe4bpsvknx6jh2a3vf4xhgtynic5iimjr5eofq6y",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0",
+        "required_tfil": 12,
+        "required_test_usdfc": 0,
+        "ready": false
+      },
+      {
+        "role": "client",
+        "address": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+        "t4": "t410fkpvdbyecnvv5dperyp5smpgt4zvl6a3sdr2ryay",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0",
+        "required_tfil": 2,
+        "required_test_usdfc": 5,
+        "ready": false
+      }
+    ],
+    "ready": false
+  },
+  "rechecks": {
+    "earlier_observed_utc": "2026-12-14T04:17:18.059003+00:00",
+    "earlier_finalized": 4329781,
+    "earlier_balances": [
+      {
+        "role": "target",
+        "address": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+        "t4": "t410fscbfimvvocanzqxnnpwa576zoc4hymxfwdxnn7q",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0",
+        "required_tfil": 12,
+        "required_test_usdfc": 0,
+        "ready": false
+      },
+      {
+        "role": "control",
+        "address": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+        "t4": "t410fe4bpsvknx6jh2a3vf4xhgtynic5iimjr5eofq6y",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0",
+        "required_tfil": 12,
+        "required_test_usdfc": 0,
+        "ready": false
+      },
+      {
+        "role": "client",
+        "address": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+        "t4": "t410fkpvdbyecnvv5dperyp5smpgt4zvl6a3sdr2ryay",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0",
+        "required_tfil": 2,
+        "required_test_usdfc": 5,
+        "ready": false
+      }
+    ],
+    "observed_utc": "2026-12-14T04:17:49+00:00",
+    "finalized": 4329844,
+    "latest": 4329848,
+    "unfinalized_latest_balances": [
+      {
+        "role": "target",
+        "address": "0x90825432b57080dcc2ed6bec0effd970b87c32e5",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0"
+      },
+      {
+        "role": "control",
+        "address": "0x2702f9554dbf927d03752f2e734f0d40ba843131",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0"
+      },
+      {
+        "role": "client",
+        "address": "0x53ea30e0826d6bd1bc91c3fb263cd3e66abf0372",
+        "tfil_atto": "0",
+        "test_usdfc_base": "0"
+      }
+    ]
+  },
+  "settings": {
+    "chain": 314159,
+    "height": 4329688,
+    "block_hash": "0x76143062638d5472e3461c35dc64b6ecbb3a5a92133c643cbbdcd0e18b0d4eb3",
+    "timestamp": 1797217020,
+    "period": 240,
+    "window": 20,
+    "challenges": 5,
+    "challenge_finality": 10,
+    "registration_attoFIL": 5000000000000000000,
+    "cleanup_attoFIL": 100000000000000000,
+    "token": "0xb3042734b608a1b16e9e86b374a3f3e389b4cdf0",
+    "monthly_base": 120000000000000000,
+    "create": 25000000000000000,
+    "add_one": 11000000000000000,
+    "reserve": 500000000000000000,
+    "lockup_epochs": 86400
+  },
+  "owned_experiment": {
+    "verdict": "INCONCLUSIVE",
+    "phase": "preflight",
+    "interruption_performed": false,
+    "restart_evidence": null,
+    "manual_recovery": "UNKNOWN",
+    "retrieval_verified": false,
+    "missed_periods": null,
+    "latency_seconds": null,
+    "recovery_seconds": null
+  },
+  "resources": {
+    "cost_usd": 0,
+    "billable_resources_created": [],
+    "cloud_tasks_created": [],
+    "dns_records_created": [],
+    "transactions_submitted": [],
+    "cleanup_actions": [],
+    "basis": "Initial check only. No resources had been provisioned or transactions submitted at that time."
+  }
+}

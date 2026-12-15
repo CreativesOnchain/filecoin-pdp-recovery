@@ -1,0 +1,15 @@
+test_empty_selection
+test_ended_needs_review
+test_false_pass_on_changed_return
+test_full_rpc_path_on_saved_data
+test_missing_subcall
+test_no_survivorship_bias
+test_provider_changed
+test_rebuild
+test_same_provider_two_outcomes
+test_unreadable
+test_wrong_abi
+test_wrong_chain
+test_wrong_id
+test_wrong_target
+14 tests passed

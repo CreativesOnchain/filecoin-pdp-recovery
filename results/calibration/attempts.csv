@@ -1,0 +1,10 @@
+check,outcome,detail
+Compute client,Not installed,The initial environment lacked a configured cloud client and Docker daemon. Compose configuration was checked separately.
+Console,Partially verified,"Compute quotas, project access and DNS were still unverified at this checkpoint."
+Calibration faucets,Funding not completed,Initial token requests returned HTTP 403 or failed DNS resolution. No tokens arrived during this check.
+Calibration balance,Insufficient,"All three Calibration accounts had zero balances at finalized epoch 4,329,747."
+Cleanup trace,"Initial verifier assertion failed, then corrected","The scan for dataset 62531 found two proofs, one at the request epoch. The comparison uses the latest proof strictly before that epoch. Both remain in lifecycle.json."
+Registry inspection,Limited,"The provider lookup used an explicit page offset. Some entries could not be decoded, so the sample cannot establish how many providers were registered."
+Official Docker Compose,Offline configuration passed,"Compose 5.8.1 merged the base configuration, Calibration override and lab overlay. This step did not start containers."
+Dev registration,Offline encoding passed,Synapse Core and viem encoded and decoded the development registration for both providers with a 100 GiB capacity. This was an offline test.
+Calibration balance recheck,Insufficient,"Balances remained zero at finalized epochs 4,329,781 and 4,329,844. Later deposits are recorded separately."

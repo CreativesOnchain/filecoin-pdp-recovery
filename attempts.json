@@ -1,0 +1,87 @@
+[
+  {
+    "stage": "cleanup setup",
+    "observation": "The project level IAM change was declined. No project role was assigned.",
+    "response": "Temporary permissions applied only to the six lab resources."
+  },
+  {
+    "stage": "observer address",
+    "observation": "External address lookup was unavailable.",
+    "response": "The observer used the caller address from the project's audit log. The public record omits that address."
+  },
+  {
+    "stage": "cleanup setup",
+    "observation": "Reading the IAM service account policy via GET failed with 404. Google Resource Manager and Cloud Billing reads encountered quota limits.",
+    "response": "Used the documented service account POST method and spaced read attempts. Retained the successful authenticated billing result."
+  },
+  {
+    "stage": "dispatcher",
+    "observation": "A Cloud Tasks manual run returned HTTP 429. The test was removed.",
+    "response": "The queued test disappeared after its dispatch time. The test checked dispatch only. It did not exercise deletion."
+  },
+  {
+    "stage": "network",
+    "observation": "The VPC operation URL used the www.googleapis.com host form. The local scope check rejected that operation link.",
+    "response": "Normalized Google's Compute host, retained project and zone checks and confirmed the VPC configuration before proceeding."
+  },
+  {
+    "stage": "target shell",
+    "observation": "The terminal could not render the disk listing.",
+    "response": "The disk listing succeeded with compatible output encoding."
+  },
+  {
+    "stage": "target startup",
+    "observation": "The container health endpoint was ready while the local head was still epoch 0. Curio logged cancelled RPC contexts during snapshot catch-up.",
+    "response": "Required an advancing, current Calibration head before the stability gate. Included the startup samples."
+  },
+  {
+    "stage": "target admin",
+    "observation": "The admin endpoint required authenticated HTTPS. Repeated attempts returned HTTP 429.",
+    "response": "The operator verified the certificate over SSH, waited for the retry interval and reused a local session."
+  },
+  {
+    "stage": "target ping",
+    "observation": "The owned HTTPS endpoint returned 503 before worker import and indicated missing wallet configuration.",
+    "response": "Confirmed exact HTTP 200 health body after dedicated worker import. No retrieval claim follows from this health check."
+  },
+  {
+    "stage": "observer continuity",
+    "observation": "Local sampling was interrupted during setup. The operator network later changed.",
+    "response": "Preserved incomplete local records. Used bounded, independent guest samples. Refreshed the single observer rule from authenticated cloud activity. Deferred the stop to a later complete window."
+  },
+  {
+    "stage": "first upload",
+    "observation": "The first target upload failed before dataset creation with no hash space range owns this hash. Rechecking showed no prior rail or target dataset.",
+    "response": "Preserved the intent. Restarted each Skiff container manually before enrollment to initialize hash space after storage attachment. Retried the same bytes on the same target. No dataset replacement."
+  },
+  {
+    "stage": "interruption preparation",
+    "observation": "An initial shell invocation could not source the relative environment. The first Compose attempt lacked forest.yaml and exited before stopping Skiff.",
+    "response": "Used the explicit relative path, staged the missing configuration and checked container status. Retained the aborted attempt separately. The successful journal starts at the verified stop."
+  },
+  {
+    "stage": "finality",
+    "observation": "Public finalized heights sometimes regressed or lagged. The initial independent GLIF comparison also returned a head below the review cutoff. That first comparison error has no saved raw response.",
+    "response": "Retained the timed probes. Rejected stale observations. A new GLIF read at finalized 4333276 matched the primary fixed-height results."
+  },
+  {
+    "stage": "secondary finality",
+    "observation": "The first chain.love observation for the final scheduler review was stale and discarded. Several subsequent requests to both sites also returned earlier heights.",
+    "response": "Preserved subsequent stale replies. Waited for a current finalized review at 4333502 without changing the trial window."
+  },
+  {
+    "stage": "final partial period",
+    "observation": "The first client final-settle request for 71255 returned an error with no submitted hash. Both rails retained 24 epochs beyond the prior cursor, despite zero lockup period.",
+    "response": "Recorded both NoProgressInSettlement read-only previews at height 4333517. Deferred further settlement until the next period deadline."
+  },
+  {
+    "stage": "closure confirmation",
+    "observation": "Some finalized heads were below already-reviewed heights. An early lookup of the control cleanup receipt also failed.",
+    "response": "Retained closure observations with the heights used. Waited for a complete review at height 4333763. Verified both final cursors and both successful cleanup transactions."
+  },
+  {
+    "stage": "cleanup queue",
+    "observation": "Cloud Tasks returned a continuation token with the first six entries. The single-page check stopped queue removal.",
+    "response": "Enumerated all pages. Required exact equality with the six scheduled task names and an empty compute inventory before removal."
+  }
+]

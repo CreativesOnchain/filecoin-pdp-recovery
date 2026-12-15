@@ -1,0 +1,28 @@
+{
+  "chain": 314159,
+  "start": "4332260",
+  "end": "4332260",
+  "providers": {
+    "target": null,
+    "control": null
+  },
+  "balance": {
+    "funds": "0",
+    "lockupCurrent": "0",
+    "lockupRate": "0",
+    "lockupLastSettledAt": "0",
+    "availableFunds": "0"
+  },
+  "approval": {
+    "isApproved": false,
+    "rateAllowance": "0",
+    "lockupAllowance": "0",
+    "rateUsage": "0",
+    "lockupUsage": "0",
+    "maxLockupPeriod": "0"
+  },
+  "rails": {
+    "items": [],
+    "total": "0"
+  }
+}

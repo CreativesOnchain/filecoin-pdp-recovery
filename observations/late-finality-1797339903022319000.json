@@ -1,0 +1,58 @@
+{
+  "utc": "2026-12-15T13:05:03Z",
+  "source": "glif",
+  "rpc": [
+    [
+      "eth_chainId",
+      [],
+      "0x4cb2f"
+    ],
+    [
+      "eth_getBlockByNumber",
+      [
+        "finalized",
+        false
+      ],
+      {
+        "hash": "0x8882a401312840c653b3dddb2cb4ef4b900725b0609396ebf2d39cbdf679a903",
+        "parentHash": "0x2ef6011be0ea43ed353c0cdb435eb394a859be22777e56e5deee6598d0b23226",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "miner": "0x0000000000000000000000000000000000000000",
+        "stateRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "transactionsRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "receiptsRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "logsBloom": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "difficulty": "0x0",
+        "totalDifficulty": "0x0",
+        "number": "0x4220d3",
+        "gasLimit": "0x4a817c800",
+        "gasUsed": "0x87ba641b",
+        "timestamp": "0x6b213a66",
+        "extraData": "0x",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "baseFeePerGas": "0x71",
+        "size": "0x0",
+        "transactions": [
+          "0x78871bdf7d903f7b566f743e35a13a3783b49283c6363a3950b3f4ccee0e8a9f",
+          "0x2e8f7787b17002769092184aed1559aa8a8c026e85a96c986a5c321874039949",
+          "0x336774545d85c5e743c15dbf42cbac6ee35b3fdbdad8f0250333cda21ded2839",
+          "0x245f097e1effc1308c71f66aec84972a2074a7cf5615e9c1d95dc33098cfc47e",
+          "0x3cc9ba9d5ac6cea055d316761669d4d7e895c2f03e90d45be0aae67363095ca8",
+          "0x1ccf93100f0c9ea0def38a14f15c858df896d3ea888b19234a725a2da2d1511f",
+          "0x4b075430a911172157ecbc0c41e53f7dde521ccf964d07244b2b17cf789a41f8",
+          "0x5cf243c70fdb9d9a453b678797dac435a5455fcf79469480b7fa8c06074c39d7",
+          "0xcfb79dd15ba3c1eb3b7710c5f57c4e52e7dd88bcb3b50449fb2b66498ab4b695",
+          "0x6217447752234acc2f3d56dc6cf3804b816657b0c251162116d28c849daca971",
+          "0x73710d4d95acd71810b368d12bd583e62ab5b7558e14c3bd48b393a44f3e3510",
+          "0x0bcb8ba3a761d18fa1ae9611a71395785538d7de69226a9bc7785f8a241300be",
+          "0x1d1435db9b91c4afc760053b6a57a5aa437414dcb999e7e36dfcb6a3d41bcfe6",
+          "0x6c1580acb4eca5ed29f2e50d596d8ced17196397586bab63f9f2bc3e071246b6",
+          "0x970a84e3e520442619278bb71b6928396410feabd9106df3aa833562e6e8265f"
+        ],
+        "uncles": []
+      }
+    ]
+  ],
+  "minimum": 4333781
+}

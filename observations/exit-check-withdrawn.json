@@ -1,0 +1,29 @@
+{
+  "height": "4333782",
+  "rows": [
+    {
+      "role": "target",
+      "railId": "71255",
+      "funds": {
+        "funds": "0",
+        "lockupCurrent": "0",
+        "lockupRate": "0",
+        "lockupLastSettledAt": "4333779",
+        "availableFunds": "0"
+      },
+      "status": "RailInactiveOrSettled"
+    },
+    {
+      "role": "control",
+      "railId": "71256",
+      "funds": {
+        "funds": "0",
+        "lockupCurrent": "0",
+        "lockupRate": "0",
+        "lockupLastSettledAt": "4333781",
+        "availableFunds": "0"
+      },
+      "status": "RailInactiveOrSettled"
+    }
+  ]
+}

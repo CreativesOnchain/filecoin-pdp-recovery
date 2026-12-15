@@ -1,0 +1,57 @@
+{
+  "chain": 314159,
+  "start": "4332284",
+  "end": "4332284",
+  "providers": {
+    "target": {
+      "id": "77",
+      "worker": "0x90825432B57080DcC2Ed6bEc0eFfd970b87C32E5",
+      "payee": "0x90825432B57080DcC2Ed6bEc0eFfd970b87C32E5",
+      "min": "1048576",
+      "max": "2097152",
+      "active": true,
+      "dev": "0x646576",
+      "capacity": "0x64"
+    },
+    "control": {
+      "id": "78",
+      "worker": "0x2702F9554DBF927d03752f2e734f0d40bA843131",
+      "payee": "0x2702F9554DBF927d03752f2e734f0d40bA843131",
+      "min": "1048576",
+      "max": "2097152",
+      "active": true,
+      "dev": "0x646576",
+      "capacity": "0x64"
+    }
+  },
+  "balance": {
+    "funds": "4928000000000000000",
+    "lockupCurrent": "1168007546345410494",
+    "lockupRate": "2777832968894",
+    "lockupLastSettledAt": "4332284",
+    "availableFunds": "3759992453654589506"
+  },
+  "approval": {
+    "isApproved": true,
+    "rateAllowance": "10000000000000",
+    "lockupAllowance": "4928000000000000000",
+    "rateUsage": "2777832968894",
+    "lockupUsage": "1168004768512441600",
+    "maxLockupPeriod": "86400"
+  },
+  "rails": {
+    "items": [
+      {
+        "railId": "71255",
+        "isTerminated": false,
+        "endEpoch": "0"
+      },
+      {
+        "railId": "71256",
+        "isTerminated": false,
+        "endEpoch": "0"
+      }
+    ],
+    "total": "2"
+  }
+}

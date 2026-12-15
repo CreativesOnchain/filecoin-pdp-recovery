@@ -1,0 +1,56 @@
+{
+  "utc": "2026-12-15T08:41:15Z",
+  "source": "chainlove",
+  "rpc": [
+    [
+      "eth_getBlockByNumber",
+      [
+        "finalized",
+        false
+      ],
+      {
+        "hash": "0xca116306acf4ccac4bba7f71802b3b00f0c7fc59b21c28d69238dc6d02f5d80a",
+        "parentHash": "0x0aecc7a044f9f96e27361f47ca87551c2437532de483e6de3280ac29e723b092",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "miner": "0x0000000000000000000000000000000000000000",
+        "stateRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "transactionsRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "receiptsRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "logsBloom": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "difficulty": "0x0",
+        "totalDifficulty": "0x0",
+        "number": "0x421ec3",
+        "gasLimit": "0x4a817c800",
+        "gasUsed": "0xac51b8e7",
+        "timestamp": "0x6b20fc86",
+        "extraData": "0x",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "baseFeePerGas": "0x64",
+        "size": "0x0",
+        "transactions": [
+          "0x63d8b44c9b27934a807fc91f8b1d7a7b992362d6bd43bc271699409f123eeba7",
+          "0x5591bba6c1e36418b725bcff4716c451716bd709deb0ea515151311693271554",
+          "0xd8c73b5df07111f5de0b2f865df66434feea444634a5c5084bb0ed308ad4c704",
+          "0xb0cced6e75c657785a189082ca6c910659ed7c9234432ad6d190b274ae9c2291",
+          "0xda67c6239f9468f99b0d7fa7b6a42433ab62d8f8f67cb8c93792a56ba5f5f9c9",
+          "0xfc51e030f2dfa234f00d8451e7e344315a1f36e3066306b041ef9c70a50a661a",
+          "0x8a0e8e8e273322ffc37f8fbdf962b3cab8088c02159fc751eaafd7e833fd8fdd",
+          "0xf1308b184a888c48b94d03d26e483f24f39dc607d8157608bdb7d65d3e56ea24",
+          "0xa7e9c9d748085997803416239021c4ec67d8d32359d36f69bb51538bc0785ca7",
+          "0x863f057bfebd90e7d990581de69e65c564b7d659b98de6d4b7f937ffacd9e45a",
+          "0x8332a357da2452a015dddb29cb4179ce3e58ba93b0cab8284c3f7e831b96dbf6",
+          "0xb3a4af953cb7a2b614f647c4dc50f676a009ad0d9d0c6b28a673c0fbf16b3849",
+          "0x878d77ce6f07b4bb44f5171c24b46162b9a1828a3ceeeaa1cddc0d3f3435a36a",
+          "0x9e04f8439ad9678f7f485199cd78a8f13d879217255bd3974673c198216f96f1",
+          "0x70811c2e65b53e8b6dbfcbc8f1593649fb6a151e476fe359a8be3f01f12902b3",
+          "0x3c1f8e3d2f5c4ffba6f6ed0cc5119afa4e77b836b0594f962efca0ea5d4601ec",
+          "0x5a8ccc8f579c3f1199458b8b6f7f33872affffd3795731696d9df35c845129b9",
+          "0xcbacbaddf57ef6df38f782fc24d80e261472155c8edccb0dc0a972c33cbe8d33",
+          "0x62849a30a9149ec46eac9abb75458dbe31cc56b275bf162a9fe3d8609c48458b"
+        ],
+        "uncles": []
+      }
+    ]
+  ]
+}

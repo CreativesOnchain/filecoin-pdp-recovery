@@ -1,0 +1,24 @@
+{
+  "target": {
+    "role": "target",
+    "origin": "https://136.111.227.187",
+    "path": "/public/bafkzcibeqcad6eegj7v63fbkilcxcapqsordvsw5j7wd6yjufw72jxhrwuc7p262ba",
+    "unix": 1797295024,
+    "status": 200,
+    "size": 1048576,
+    "sha256": "78d7d41b83f999bf95cb4b051a9d9bc08a8e946ef690af8b7a592ba5cf9d1838",
+    "match": true,
+    "elapsed_ms": 13953
+  },
+  "control": {
+    "role": "control",
+    "origin": "https://34.45.200.201",
+    "path": "/public/bafkzcibeqcad6ehkbo7fu23vhq4gluwldkeecorjuxtfeoevqduzmvz433ualfkqa4",
+    "unix": 1797295039,
+    "status": 200,
+    "size": 1048576,
+    "sha256": "99d36469e1c021a84f9eac90e2d3ec7e8f60c9689c25f0fa5562cc0092a538a0",
+    "match": true,
+    "elapsed_ms": 14766
+  }
+}

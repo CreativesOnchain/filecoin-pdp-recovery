@@ -1,0 +1,46 @@
+{
+  "chain": 314159,
+  "start": "4332267",
+  "end": "4332267",
+  "providers": {
+    "target": {
+      "id": "77",
+      "worker": "0x90825432B57080DcC2Ed6bEc0eFfd970b87C32E5",
+      "payee": "0x90825432B57080DcC2Ed6bEc0eFfd970b87C32E5",
+      "min": "1048576",
+      "max": "2097152",
+      "active": true,
+      "dev": "0x646576",
+      "capacity": "0x64"
+    },
+    "control": {
+      "id": "78",
+      "worker": "0x2702F9554DBF927d03752f2e734f0d40bA843131",
+      "payee": "0x2702F9554DBF927d03752f2e734f0d40bA843131",
+      "min": "1048576",
+      "max": "2097152",
+      "active": true,
+      "dev": "0x646576",
+      "capacity": "0x64"
+    }
+  },
+  "balance": {
+    "funds": "0",
+    "lockupCurrent": "0",
+    "lockupRate": "0",
+    "lockupLastSettledAt": "0",
+    "availableFunds": "0"
+  },
+  "approval": {
+    "isApproved": false,
+    "rateAllowance": "0",
+    "lockupAllowance": "0",
+    "rateUsage": "0",
+    "lockupUsage": "0",
+    "maxLockupPeriod": "0"
+  },
+  "rails": {
+    "items": [],
+    "total": "0"
+  }
+}

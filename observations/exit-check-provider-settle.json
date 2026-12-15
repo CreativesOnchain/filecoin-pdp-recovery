@@ -1,0 +1,50 @@
+{
+  "height": "4333729",
+  "rows": [
+    {
+      "role": "target",
+      "railId": "71255",
+      "funds": {
+        "funds": "42785019769457830",
+        "lockupCurrent": "0",
+        "lockupRate": "0",
+        "lockupLastSettledAt": "0",
+        "availableFunds": "42785019769457830"
+      },
+      "rail": {
+        "token": "0xb3042734b608a1B16e9e86B374A3f3e389B4cDf0",
+        "from": "0x53eA30E0826D6BD1bc91C3Fb263Cd3E66abF0372",
+        "to": "0x90825432B57080DcC2Ed6bEc0eFfd970b87C32E5",
+        "operator": "0x02925630df557F957f70E112bA06e50965417CA0",
+        "validator": "0x02925630df557F957f70E112bA06e50965417CA0",
+        "paymentRate": "1388916484447",
+        "lockupPeriod": "0",
+        "lockupFixed": "0",
+        "settledUpTo": "4333485",
+        "endEpoch": "4333509",
+        "commissionRateBps": "0",
+        "serviceFeeRecipient": "0x02925630df557F957f70E112bA06e50965417CA0"
+      },
+      "preview": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "4333509",
+        "No proven epochs in the requested rangeterminated rail fully settled and finalized."
+      ]
+    },
+    {
+      "role": "control",
+      "railId": "71256",
+      "funds": {
+        "funds": "43448366282429716",
+        "lockupCurrent": "0",
+        "lockupRate": "0",
+        "lockupLastSettledAt": "0",
+        "availableFunds": "43448366282429716"
+      },
+      "status": "RailInactiveOrSettled"
+    }
+  ]
+}

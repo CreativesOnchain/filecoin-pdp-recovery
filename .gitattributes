@@ -1,0 +1,5 @@
+* text=auto eol=lf
+evidence/** -text
+results/** -text
+comparison/observations.json -text
+*.sha256 -text
